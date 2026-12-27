@@ -1,0 +1,84 @@
+GUIDA IMMAGINI & STRUTTURA — KHARVEN v2.2 (MODULARE · PRONTA PER GITHUB PAGES)
+===============================================================================
+
+Formati supportati automaticamente da js/media.js:
+  .webp (consigliato per peso leggero su telefono), .jpg, .png
+  (il motore legge assets/manifest.json e carica solo i file esistenti;
+ priorita': .webp -> .jpg -> .png; se un file manca mostra un'icona alternativa.)
+Dopo aver aggiunto, sostituito o rimosso immagini, rilanciare:
+  python3 scripts/gen_assets_manifest.py
+
+1. IMMAGINI BASE GIA' INCLUSE IN assets/
+-----------------------------------------
+- assets/intro_bg.jpg        -> Sfondo schermata titolo / fallback hub
+- assets/relics_table.jpg    -> Sfondo sale interne / reliquie
+- assets/account_bg.jpg      -> Sfondo schermata Account & Cloud Sync
+- assets/account_crest.png   -> Stemma in ossidiana e oro
+- assets/recovery_key.png    -> Chiave runica recupero password
+
+2. SFONDI LUOGHI & PROPRIETA' (assets/locations/ — formato 16:9, es. 1280x720)
+-----------------------------------------------------------------------------
+ATTIVO GIA' ORA su #loc-hero! Puoi mettere <id>.webp/.jpg/.png oppure le varianti
+<id>_giorno e <id>_notte per gli spazi aperti:
+- Hub citta': stanza_ottavia, taverna_ottavia, piazza_canali, magazzino_sale, bagni_cenere, ponte_chiuse, covo_sotterraneo, darsena_mastini, ambulatorio_cerusica
+- 5 Proprieta' (usate quando sei nel Covo): sotterraneo, magazzino_darsena, casa_pietra, villa_lanterne, tenuta_ossidiana
+- Stanze Covo & Dungeon (predisposte): stanza_bdsm, alcova, stalla_hucow, sala_specchi, sala_clinica, sala_shibari, bagno_turco, laboratorio_alchemico, camera_sospensioni, celle_isolamento, salone_vip, cortile_esposizione, dg_fogne_mastini, dg_cripta_eclissi, dg_prigioni_corte, dg_sotterranei_velluto
+
+3. GALLERIA, BESTIARIO, TROFEI & RELIQUIE (ATTIVI GIA' ORA con Lightbox!)
+-------------------------------------------------------------------------
+- assets/gallery/<nome_file> (16:9):
+  * gallery_06.webp/.jpg  (gal_sera_camera — Risveglio di Sera)
+  * gallery_01.webp/.jpg  (gal_rossa — Rossa sul Sale)
+  * gallery_05.webp/.jpg  (gal_bagni — Vapore ai Bagni di Cenere)
+  * gallery_03.webp/.jpg  (gal_vael — Vael in Castità)
+  * gallery_02.webp/.jpg  (gal_ponte — Perquisizione sul Ponte)
+  * gallery_12.webp/.jpg  (gal_tenda — Notte Calda in Tenda)
+  * gallery_10.webp/.jpg  (gal_marrok — Caduta del Capo Mastino)
+  * gallery_08.webp/.jpg  (gal_ambulatorio — Visita all'Ambulatorio della Cerusica)
+  * gallery_09.webp/.jpg  (gal_sera_vendetta — La Rivolta di Sera (Demone del Marchio))
+  * gallery_07.webp/.jpg  (gal_pet_pony — Parata Petplay & Ponyplay in Piazza)
+
+- assets/bestiary/<id_scontro>.webp/.jpg (3:4):
+  rissa_taverna, magazzino_rossa, bagni_coppia, bagni_pattuglia_3, ponte_chiuse, boss_marrok, taglia_vicoli_lv1, taglia_pattuglia_lv2, taglia_cappella_lv3, taglia_chiatte_lv4, taglia_corvus_lv5, fossa_quick_1, fossa_quick_naked, fossa_champ_1, fossa_champ_2, fossa_champ_3, fossa_champ_4, fossa_champ_5
+
+- assets/trophies/<nome_file>.webp/.jpg (1:1):
+  * trophy_01.webp/.jpg  (tr_taverna — Debito di Ottavia Saldato)
+  * trophy_02.webp/.jpg  (tr_rossa — Pugnale di Rossa)
+  * trophy_03.webp/.jpg  (tr_bagni — Chiave dei Bagni di Cenere)
+  * trophy_04.webp/.jpg  (tr_ponte — Manette del Ponte delle Chiuse)
+  * trophy_05.webp/.jpg  (tr_marrok — Sigillo dei Bassifondi)
+  * tr_corvus.webp/.jpg  (tr_corvus — Frusta Spezzata di Ser Corvus)
+  * tr_fossa_re.webp/.jpg  (tr_fossa_re — Corona di Ferro della Fossa Clandestina)
+
+- assets/relics/<nome_file>.webp/.jpg (1:1):
+  * relic_01.webp/.jpg  (rel_collare — Marchio d'Acciaio Spezzato)
+  * relic_03.webp/.jpg  (rel_lettera_ottavia — Biglietto di Ottavia)
+  * relic_04.webp/.jpg  (rel_registro_sale — Registro dei Carichi Rubati)
+  * relic_07.webp/.jpg  (rel_chiave_castita — Chiavetta d'Argento di Vael)
+  * relic_06.webp/.jpg  (rel_sigillo_bassifondi — Primo Sigillo d'Ossidiana)
+  * rel_lettera_convoglio.webp/.jpg  (rel_lettera_convoglio — Lettera di Convoglio della Corte di Velluto)
+
+4. ALTRE CARTELLE COLLEGATE IN assets/ PER LE PROSSIME IMMAGINI
+--------------------------------------------------------------------------
+- assets/sera/       -> succubus_piccola, succubus_umana, succubus_nuda, incubus_*, futa_*
+- assets/npcs/       -> ottavia, ottavio, vespera, vespero, fabbro, sarto, bottegaio, emissario_corte
+- assets/pg/         -> uomo, donna, futa (+ <genere>_<classe>, <genere>_nudo, uomo_fem)
+- assets/slaves/     -> prig_nira, prig_vex, prig_rossa, prig_kora, prig_leda, prig_vael,
+                        prig_lyssa, prig_mirella, prig_sable, prig_yvette, prig_zara, prig_astrid,
+                        sch_loren, sch_kuro, sch_elena, sch_mira, sch_selene, sch_dante, sch_kiara, sch_milo, sch_iris, sch_branko, sch_nina, sch_valerio, sch_vera, sch_tobia, sch_clelia, sch_soren, sch_gaia, sch_nico, sch_greta, sch_alessio, sch_noemi, sch_yuri, sch_amara, sch_rocco, sch_bianca, sch_liam, sch_sasha, sch_matteo, sch_morgana, sch_elias, sch_dalia, sch_marco, sch_ettore, sch_claudio, sch_flavio, sch_samuele, sch_angel, sch_noah, sch_kiki, sch_leo, sch_lilith, sch_astra, sch_chloe, sch_raven, sch_zoe, sch_medea, sch_naomi, sch_vyra
+- assets/sets/       -> I 40 Set Vestiario + 6 Set Giocattoli (es. bunny, mistress, maid, leather_master...)
+- assets/piercings/  -> pa, reverse_pa, frenum, frenum_ladder, ampallang, apadravya, dydoe, hafada, lorum, guiche, vch, hch, christina, triangle, inner_labia, outer_labia, fourchette, princess_albertina, isabella, clit_direct, capezzoli, lingua, septum, ombelico
+- assets/items/      -> Icone opzionali per singoli ID di data/catalog.json
+
+5. ARCHITETTURA MODULARE js/ (8 MODULI + media.js)
+--------------------------------------------------
+- audio.js       -> Motore audio gotico Web Audio offline
+- js/media.js    -> Caricatore immagini drop-in + Lightbox fullscreen
+- js/core.js     -> Stato, Classi, Inventario, 40+6 Set, Skill Tree, Tempo, freshState (fixato!)
+- js/cloud.js    -> Supabase Cloud Sync & Account Screen
+- js/clinic.js   -> Piercing, Keyholder, Fabbro, Sarto, Ambulatorio 6 Reparti & Medical Play
+- js/covo.js     -> 5 Proprieta', Stanze Covo, Fluidi, Cortile #5, Asta, 4 Dungeon, Sandbox, Training
+- js/story.js    -> Cronaca, HUD, Hub, Viaggi, Incontri, Sera, Taverna, Tenda, Mondo Vivo
+- js/combat.js   -> Arena Tattica, Preludi, Squadra, Sequenze Sconfitta
+- js/nightlife.js-> Fossa, Bisca, Club, Caccia, Fiera, Pony, Taglie, Mercato Schiavi, Contratti
+- js/ui_init.js  -> Modali UI, Shop, Borsa, Collezionabili, Minigiochi, Menu & init()

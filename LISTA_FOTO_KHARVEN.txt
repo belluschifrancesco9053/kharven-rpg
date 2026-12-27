@@ -1,0 +1,310 @@
+KHARVEN v2.2 - LISTA COMPLETA FOTO DA FARE
+==========================================
+File di riferimento permanente (incluso nello ZIP del gioco).
+Stato: i 30 sfondi dei luoghi (1) sono GIA' PRESENTI. Le restanti 195 foto sono da generare UNA ALLA VOLTA, in quest'ordine o a scelta.
+Dopo aver aggiunto, sostituito o rimosso immagini in assets/, rilanciare:
+  python3 scripts/gen_assets_manifest.py
+Il gioco carica solo i file elencati in assets/manifest.json.
+
+STILE UNICO PER TUTTE: semi-chibi fumettoso, tratto spesso (bold ink),
+colori pieni flat cel-shading, palette dark-gothic cremisi/oro/ossidiana.
+Niente testo, niente watermark, niente loghi nelle immagini.
+Personaggi: SOLO adulti 18+. Per i PNG il contenuto e' ESPLICITO e
+spinto come il gioco richiede: nudi, BDSM, CNC/consensual-non-consent
+roleplay, dominazione/sottomissione, bondage, umiliazione, petplay/
+ponyplay, hucow, castita, piercing, fluidi e feticismi presenti nel gioco.
+
+FORMATI (il gioco consulta assets/manifest.json; priorita' .webp -> .jpg -> .png):
+- locations e gallery: 16:9 orizzontale (768x512 o 1280x720, .jpg/.webp)
+- bestiary (pannelli lotta): 3:4 verticale (512x768)
+- trophies, relics, avatar/ritratti: 1:1 o 3:4 secondo sezione
+- se manca un file il gioco NON si rompe: mostra fallback pulito.
+
+INDICE: 1 locations (30) | 2 gallery (10) | 3 bestiary (18) | 4 trophies (7)
+5 relics (6) | 6 Sera (9) | 7 NPC (8) | 8 PG (7 core + 18 varianti)
+9 Sub slaves (60) | 10 set vestiario/giocattoli (46) | 11 piercing (24)
+OPZIONALI: icone dei 669 item di catalogo in assets/items/<id>.jpg (collegate a inventario, equipaggiamento e negozi).
+
+1) HEADER LUOGHI - assets/locations/<nome>.jpg  (16:9) - GIA' PRESENTI (30/30)
+------------------------------------------------------------
+- [PRESENTE] assets/locations/alcova.jpg
+- [PRESENTE] assets/locations/ambulatorio_cerusica.jpg
+- [PRESENTE] assets/locations/bagni_cenere.jpg
+- [PRESENTE] assets/locations/bagno_turco.jpg
+- [PRESENTE] assets/locations/camera_sospensioni.jpg
+- [PRESENTE] assets/locations/casa_pietra.jpg
+- [PRESENTE] assets/locations/celle_isolamento.jpg
+- [PRESENTE] assets/locations/cortile_esposizione.jpg
+- [PRESENTE] assets/locations/covo_sotterraneo.jpg
+- [PRESENTE] assets/locations/darsena_mastini.jpg
+- [PRESENTE] assets/locations/dg_cripta_eclissi.jpg
+- [PRESENTE] assets/locations/dg_fogne_mastini.jpg
+- [PRESENTE] assets/locations/dg_prigioni_corte.jpg
+- [PRESENTE] assets/locations/dg_sotterranei_velluto.jpg
+- [PRESENTE] assets/locations/laboratorio_alchemico.jpg
+- [PRESENTE] assets/locations/magazzino_darsena.jpg
+- [PRESENTE] assets/locations/magazzino_sale.jpg
+- [PRESENTE] assets/locations/piazza_canali.jpg
+- [PRESENTE] assets/locations/ponte_chiuse.jpg
+- [PRESENTE] assets/locations/sala_clinica.jpg
+- [PRESENTE] assets/locations/sala_shibari.jpg
+- [PRESENTE] assets/locations/sala_specchi.jpg
+- [PRESENTE] assets/locations/salone_vip.jpg
+- [PRESENTE] assets/locations/sotterraneo.jpg
+- [PRESENTE] assets/locations/stalla_hucow.jpg
+- [PRESENTE] assets/locations/stanza_bdsm.jpg
+- [PRESENTE] assets/locations/stanza_ottavia.jpg
+- [PRESENTE] assets/locations/taverna_ottavia.jpg
+- [PRESENTE] assets/locations/tenuta_ossidiana.jpg
+- [PRESENTE] assets/locations/villa_lanterne.jpg
+Varianti opzionali: <nome>_giorno e <nome>_notte per gli esterni
+  (piazza_canali, darsena_mastini, ponte_chiuse, villa_lanterne, tenuta_ossidiana).
+Contenuto: solo ambienti vuoti (niente PNG in primo piano negli header).
+
+2) GALLERIA COLLEZIONABILE - assets/gallery/<file>.jpg  (16:9, esplicite)
+------------------------------------------------------------
+- gallery_06  (gal_sera_camera - Risveglio di Sera)
+- gallery_01  (gal_rossa - Rossa sul Sale)
+- gallery_05  (gal_bagni - Vapore ai Bagni di Cenere)
+- gallery_03  (gal_vael - Vael in Castità)
+- gallery_02  (gal_ponte - Perquisizione sul Ponte)
+- gallery_12  (gal_tenda - Notte Calda in Tenda)
+- gallery_10  (gal_marrok - Caduta del Capo Mastino)
+- gallery_08  (gal_ambulatorio - Visita all'Ambulatorio della Cerusica)
+- gallery_09  (gal_sera_vendetta - La Rivolta di Sera (Demone del Marchio))
+- gallery_07  (gal_pet_pony - Parata Petplay & Ponyplay in Piazza)
+Contenuto: CG adulte esplicite per scena (Rossa, Bagni, Vael, Ponte,
+  Tenda, Marrok, Ambulatorio, Sera x2, pet/ponyplay). Nudi/BDSM/CNC.
+
+3) BESTIARIO / PANNELLI LOTTA - assets/bestiary/<id_scontro>.jpg  (3:4, esplicite)
+------------------------------------------------------------
+- rissa_taverna  (Due Strozzini dei Mastini)
+- magazzino_rossa  (Rossa la Tagliagole & Sgherro del Sale)
+- bagni_coppia  (Kora la Frustatrice & Dren il Bruto)
+- bagni_pattuglia_3  (Ronda dei Tre Mercenari (1 vs 3))
+- ponte_chiuse  (Caporale Vance & Leda l'Inquisitrice)
+- boss_marrok  (BOSS — Marrok, Capo dei Mastini & Guardia Scelta)
+- taglia_vicoli_lv1  (Taglia Lv.1 — Tagliagole dei Vicoli)
+- taglia_pattuglia_lv2  (Taglia Lv.2 — Pattuglia Estorsori (1 vs 2))
+- taglia_cappella_lv3  (Taglia Lv.3 — Sorella Mirella & la Cappella Sconsacrata)
+- taglia_chiatte_lv4  (Taglia Lv.4 — Il Macellaio delle Chiatte & Sable)
+- taglia_corvus_lv5  (Taglia Lv.5 — Ser Corvus & Yvette)
+- fossa_quick_1  (Fossa Clandestina — Incontro a Scommessa)
+- fossa_quick_naked  (Fossa Clandestina — Lotta Svestita (No-Abiti!))
+- fossa_champ_1  (Fossa Rank 1 — Rask il Doganiere Scartato)
+- fossa_champ_2  (Fossa Rank 2 — Zara la Vipera Nuda)
+- fossa_champ_3  (Fossa Rank 3 — Fratello Malakor delle Catene)
+- fossa_champ_4  (Fossa Rank 4 — Astrid la Spezzacollo)
+- fossa_champ_5  (Fossa Rank 5 — Re Vargo, Signore della Fossa)
+Contenuto: scena di lotta/scontro del luogo, adulti nudi o in
+  abiti strappati, grappling, bondage, CNC roleplay, dominazione.
+
+4) TROFEI - assets/trophies/<file>.jpg  (1:1)
+------------------------------------------------------------
+- trophy_01  (tr_taverna - Debito di Ottavia Saldato)
+- trophy_02  (tr_rossa - Pugnale di Rossa)
+- trophy_03  (tr_bagni - Chiave dei Bagni di Cenere)
+- trophy_04  (tr_ponte - Manette del Ponte delle Chiuse)
+- trophy_05  (tr_marrok - Sigillo dei Bassifondi)
+- tr_corvus  (tr_corvus - Frusta Spezzata di Ser Corvus)
+- tr_fossa_re  (tr_fossa_re - Corona di Ferro della Fossa Clandestina)
+
+5) RELIQUIE - assets/relics/<file>.jpg  (1:1)
+------------------------------------------------------------
+- relic_01  (rel_collare - Marchio d'Acciaio Spezzato)
+- relic_03  (rel_lettera_ottavia - Biglietto di Ottavia)
+- relic_04  (rel_registro_sale - Registro dei Carichi Rubati)
+- relic_07  (rel_chiave_castita - Chiavetta d'Argento di Vael)
+- relic_06  (rel_sigillo_bassifondi - Primo Sigillo d'Ossidiana)
+- rel_lettera_convoglio  (rel_lettera_convoglio - Lettera di Convoglio della Corte di Velluto)
+
+6) SERA (demone del Marchio) - assets/sera/<specie>_<taglia>.jpg  (3:4, esplicite)
+------------------------------------------------------------
+Specie: succubus / incubus / futa. Taglie: piccola / umana. Pi
+uccio: - succubus_piccola, succubus_umana, succubus_nuda
+  - incubus_piccola, incubus_umana, incubus_nuda
+  - futa_piccola, futa_umana, futa_nuda  (9 totali)
+Contenuto: Sera adulta nuda/esplicita in forma succubus (corna, DUE ali di pipistrello, entrambe visibili e spiegate - coda a cuore,
+  coda a cuore), incubus maschile o futa, piccola (spalla) o umana.
+
+7) RITRATTI PNG - assets/npcs/<nome>.jpg  (3:4, adulti espliciti)
+------------------------------------------------------------
+- ottavia          (taverniera matura, autoritaria, BDSM)
+- ottavio          (gemello/tavernier, dominante)
+- vespera          (cerusica/clinica, medical play)
+- vespero          (cerusico, medical play)
+- fabbro           (forgia, muscoloso, fabbro bdsm)
+- sarto            (sartoria, cucito/restauro abiti)
+- bottegaio        (negoziante bottega clandestina)
+- emissario_corte  (nobile di corte, anziano, austero)
+Per ciascuno: 1 ritratto vestito + eventuale variante _nudo se decisa.
+
+8) PROTAGONISTA - assets/pg/<nome>.jpg  (3:4, adulti espliciti)
+------------------------------------------------------------
+Core (7): uomo, donna, futa, uomo_fem (femboy/sissy),
+  uomo_nudo, donna_nuda, futa_nuda
+Varianti opzionali per classe (18):
+  uomo_ombra, uomo_cavaliere, uomo_arcanista, uomo_devoto, uomo_inquisitore, uomo_cortigiano
+  donna_ombra, donna_cavaliere, donna_arcanista, donna_devoto, donna_inquisitore, donna_cortigiano
+  futa_ombra, futa_cavaliere, futa_arcanista, futa_devoto, futa_inquisitore, futa_cortigiano
+Contenuto: PG adulto semi-nudo/nudo in posa di creazione-personaggio;
+  _nudo = nudita completa esplicita.
+
+9) SUB / SCHIAVE - assets/slaves/<id>.jpg  (3:4, adulte esplicite)
+------------------------------------------------------------
+Prigioniere possedute (12):
+- prig_nira  (Nira, Esattrice dei Mastini)
+- prig_vex  (Vex, Tagliagole dei Vicoli)
+- prig_rossa  (Rossa, Tagliagole del Sale)
+- prig_kora  (Kora, Frustatrice di Cenere)
+- prig_leda  (Leda, Inquisitrice del Ponte)
+- prig_vael  (Vael)
+- prig_lyssa  (Lyssa, Frustatrice del Pizzo)
+- prig_mirella  (Sorella Mirella, Eretica)
+- prig_sable  (Sable, la Cagna del Cantiere)
+- prig_yvette  (Yvette, Cerimoniera di Velluto)
+- prig_zara  (Zara, la Vipera della Fossa)
+- prig_astrid  (Astrid, Valchiria della Fossa)
+
+Mercato schiavi (48):
+- sch_loren  (Loren, Femboy in Gabbia, uomo)
+- sch_kuro  (Kuro, Pet Umano Addestrato, uomo)
+- sch_elena  (Elena, Ponygirl da Soma, donna)
+- sch_mira  (Mira, Paziente Ribelle, donna)
+- sch_selene  (Selene, Novizia Sconsacrata, donna)
+- sch_dante  (Dante, Ex-Mercenario Spezzato, uomo)
+- sch_kiara  (Kiara, Coniglietta del Debito, donna)
+- sch_milo  (Milo, Paggio della Corte Caduto, uomo)
+- sch_iris  (Iris, Cameriera Gotica, donna)
+- sch_branko  (Branko, Ponyboy da Tiro, uomo)
+- sch_nina  (Nina, Gattina Silenziosa, donna)
+- sch_valerio  (Valerio, Contabile Indebitato, uomo)
+- sch_vera  (Vera, Ex-Mistress Decaduta, donna)
+- sch_tobia  (Tobia, Cagnolino da Guinzaglio, uomo)
+- sch_clelia  (Clelia, Danzatrice del Velo, donna)
+- sch_soren  (Soren, Apprendista Alchimista, uomo)
+- sch_gaia  (Gaia, Lottatrice della Darsena, donna)
+- sch_nico  (Nico, Modello in Latex, uomo)
+- sch_greta  (Greta, Sarta dei Bassifondi, donna)
+- sch_alessio  (Alessio, Doganiere Corrotto, uomo)
+- sch_noemi  (Noemi, Ponygirl da Parata, donna)
+- sch_yuri  (Yuri, Acrobata di Shibari, uomo)
+- sch_amara  (Amara, Sacerdotessa dell'Ombra, donna)
+- sch_rocco  (Rocco, Fabbro Incatenato, uomo)
+- sch_bianca  (Bianca, Infermiera della Clinica, donna)
+- sch_liam  (Liam, Coniglietto del Privé, uomo)
+- sch_sasha  (Sasha, Cacciatrice di Taglie Catturata, donna)
+- sch_matteo  (Matteo, Cavaliere Caduto, uomo)
+- sch_morgana  (Morgana, Regina del Latex, donna)
+- sch_elias  (Elias, Schiavo d'Oro della Corte, uomo)
+- sch_dalia  (Dalia, Hucow della Darsena, donna)
+- sch_marco  (Marco, Toro da Mungitura, uomo)
+- sch_ettore  (Ettore, Ex-Ufficiale Caduto, uomo)
+- sch_claudio  (Claudio, Servo Incatenato, uomo)
+- sch_flavio  (Flavio, Gimp Silenzioso, uomo)
+- sch_samuele  (Samuele, Pup Obbediente, uomo)
+- sch_angel  (Angel, Sissy Principessa in Pizzo, uomo)
+- sch_noah  (Noah, Camerierina Sissy, uomo)
+- sch_kiki  (Kiki, Coniglietto del Privé, uomo)
+- sch_leo  (Leo, Collegiale Sissy Ribelle, uomo)
+- sch_lilith  (Lilith, Cortigiana Futa della Corte, futa)
+- sch_astra  (Astra, Valchiria Futa dell'Arena, futa)
+- sch_chloe  (Chloe, Hucow Futa da Mungitura, futa)
+- sch_raven  (Raven, Mistress Futa in Latex, futa)
+- sch_zoe  (Zoe, Coniglietta Futa in Gabbietta, futa)
+- sch_medea  (Medea, Sacerdotessa Futa dell'Eclissi, futa)
+- sch_naomi  (Naomi, Bambola Futa di Porcellana, futa)
+- sch_vyra  (Vyra, Corsara Futa dei Moli, futa)
+Contenuto: ritratto di corpo intero adulto, nudo, collare/catene,
+  posa di presentazione al mercato/asta. Varianti _nuda/_hucow SOLO se decise
+  (raddoppiano/triplicano la lista).
+
+10) SET VESTIARIO E GIOCATTOLI - assets/sets/<id>.jpg  (3:4, adulti espliciti)
+------------------------------------------------------------
+- bunny  (Set Coniglietta (Bunny))
+- rigger  (Set Rigger / Shibari)
+- mistress  (Set Dom / Mistress)
+- maid  (Set Maid Gotica)
+- suora  (Set Suora Oscura)
+- pet  (Set Petplay Completo)
+- pony  (Set Ponyplay Completo)
+- latex  (Set Latex & Cerniere)
+- harem  (Set Cortigiana dell\)
+- infermiera  (Set Infermiera della Clinica)
+- sacerdotessa  (Set Sacerdotessa Cremisi)
+- corsara  (Set Corsara dei Canali)
+- schiava  (Set Schiava in Catene)
+- assassina  (Set Assassina d\)
+- collegiale  (Set Collegiale Gotica)
+- reggente  (Set Reggente d\)
+- leather_master  (Set Signore del Cuoio (Leather))
+- inquisitore  (Set Inquisitore d\)
+- nobile_velluto  (Set Nobile della Corte di Velluto)
+- capitano_canali  (Set Capitano dei Canali)
+- gladiatore_fossa  (Set Gladiatore della Fossa)
+- rigger_uomo  (Set Rigger Maschile)
+- pup_uomo  (Set Pup / Sub Maschile)
+- militare  (Set Militare / Ufficiale)
+- sacerdote  (Set Sacerdote Oscuro)
+- cultista  (Set Cultista dell\)
+- carceriere  (Set Carceriere dei Sotterranei)
+- prigioniero  (Set Prigioniero in Catene)
+- fb_principessa  (Set Sissy Principessa in Pizzo)
+- fb_goth  (Set Femboy Gotico & Rete)
+- fb_maid  (Set Camerierina / Maid Sissy)
+- fb_bunny  (Set Coniglietto da Privé)
+- fb_collegiale  (Set Collegiale Sissy)
+- fb_latex  (Set Femboy in Latex & Cerniere)
+- fb_novizio  (Set Novizio Sconsacrato)
+- hucow_vacca  (Set Vacca da Mungitura (Hucow))
+- hucow_toro  (Set Toro da Mungitura (Bull))
+- gimp_enclosure  (Set Gimp / Total Enclosure)
+- doll_vivente  (Set Bambola Vivente (Doll))
+- human_furniture  (Set Mobili Umani (Human Furniture))
+- toy_castita  (Set Castità & Negazione)
+- toy_clinica  (Set Clinica & Sounding)
+- toy_pet_code  (Set Pet & Code)
+- toy_privazione  (Set Silenzio & Privazione)
+- toy_vincoli  (Set Vincoli Pesanti)
+- toy_strapon  (Set Strap-on & Dominio)
+Contenuto: un adulto che indossa il set completo (o usa i giocattoli,
+  per i toy_*), nudo sotto gli accessori dove il set lo prevede.
+
+11) PIERCING - assets/piercings/<id>.jpg  (1:1, espliciti)
+------------------------------------------------------------
+- pa  (Prince Albert (PA))
+- reverse_pa  (Reverse Prince Albert)
+- frenum  (Frenum (Frenulo))
+- frenum_ladder  (Frenum Ladder (Scala Multipla))
+- ampallang  (Ampallang (Orizzontale — Estremo))
+- apadravya  (Apadravya (Verticale — Estremo))
+- dydoe  (Dydoe (Corona del Glande))
+- hafada  (Hafada (Scroto — Pesi & Catene))
+- lorum  (Lorum (Base Inferiore))
+- guiche  (Guiche (Perineo — Pesi Pendenti))
+- vch  (VCH (Cappuccio Verticale Clitoride))
+- hch  (HCH (Cappuccio Orizzontale))
+- christina  (Christina (Pube))
+- triangle  (Triangle (Sotto il Clitoride))
+- inner_labia  (Inner Labia (Piccole Labbra — Lucchetto))
+- outer_labia  (Outer Labia (Grandi Labbra — Scudo & Pesi))
+- fourchette  (Fourchette (Posteriore))
+- princess_albertina  (Princess Albertina (Uretrale))
+- isabella  (Isabella (Profondo — Estremo))
+- clit_direct  (Clitoride Diretto (Estremo))
+- capezzoli  (Capezzoli (Coppia — Pesi & Catene))
+- lingua  (Lingua (Potenzia Gola & Orale))
+- septum  (Setto Nasale (Septum — Guinzaglio))
+- ombelico  (Ombelico ad Anello (Snodo Catena a Y))
+Contenuto: primo piano anatomico adulto del gioiello/piercing indossato
+  nella zona corretta (genitale o corporeo secondo l'oggetto).
+
+FUTURO (solo se si cablano avatar nemici in lotta): ritratto per singolo
+nemico con varianti _scomposto/_esposto - da definire con un campo
+'ritratto' nei dati scontri. Non incluso nei conteggi sopra.
+
+TOTALE previsto: 30 + 10 + 18 + 7 + 6 + 9 + 8 + 7 + 60 + 46 + 24 = 225 foto
+GIA' PRESENTI: 30 sfondi dei luoghi. RESTANO DA FARE: 195 foto.
+(piu' 18 varianti classe PG e varianti _giorno/_notte se decise).
+Procedimento: una foto alla volta -> controllo -> via alla prossima.
+A fine lavoro: integrare tutto in assets/, rilanciare python3 scripts/gen_assets_manifest.py e consegnare lo ZIP completo.

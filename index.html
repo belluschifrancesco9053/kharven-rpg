@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#06060b" />
+  <link rel="icon" href="assets/account_crest.png" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>KHARVEN v2.2 · Il Trono d'Ossidiana</title>
+  <link rel="stylesheet" href="style.css?v=2.2.0" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png" />
+</head>
+<body class="res-full">
+  <div class="bg-atmosphere" aria-hidden="true"></div>
+
+  <!-- ================= MAIN TITLE SCREEN ================= -->
+  <section id="screen-title" class="screen-title">
+    <div class="title-bg" aria-hidden="true"></div>
+    <div class="title-vignette" aria-hidden="true"></div>
+    <div class="title-embers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+    <header class="title-hero">
+      <div class="title-badge">DARK GOTHIC RPG · v2.2 · 18+ CNC · SERA DEMONIACA · 40 SET · 24 PIERCING</div>
+      <h1 class="title-logo">KHARVEN</h1>
+      <p class="title-tagline">Il Trono d'Ossidiana</p>
+    </header>
+
+    <div class="title-bottom-bar">
+      <div class="title-bottom-left">
+        <button type="button" id="btn-title-account" class="title-btn-side">
+          <span class="tb-ico">☁</span>
+          <span id="title-account-lbl">Account / Cloud</span>
+        </button>
+        <button type="button" id="btn-title-settings" class="title-btn-side">
+          <span class="tb-ico">⚙</span>
+          <span>Impostazioni</span>
+        </button>
+        <button type="button" id="btn-title-audio" class="title-btn-side" title="Attiva/Disattiva Musica">
+          <span class="tb-ico" id="title-audio-ico">🔊</span>
+          <span id="title-audio-lbl" class="title-audio-full">Audio: Attivo</span>
+        </button>
+      </div>
+
+      <div class="title-bottom-right">
+        <button type="button" id="btn-title-continue" class="title-menu-btn is-primary hidden">
+          <span class="tmb-main">Continua Partita</span>
+          <small id="title-continue-meta" class="tmb-sub"></small>
+        </button>
+        <button type="button" id="btn-title-new" class="title-menu-btn is-crimson">
+          <span class="tmb-main">Nuova Partita</span>
+          <small class="tmb-sub">Risvegliati nella Stanza 3 di Ottavia</small>
+        </button>
+        <button type="button" id="btn-title-load" class="title-menu-btn">
+          <span class="tmb-main">Carica / Importa</span>
+        </button>
+        <button type="button" id="btn-title-coll" class="title-menu-btn">
+          <span class="tmb-main">Galleria &amp; Collezionabili</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DEDICATED ACCOUNT / CLOUD SCREEN (V1.7.2) ================= -->
+  <section id="screen-account" class="screen-account hidden" aria-label="Account e Cloud Sync">
+    <div class="account-bg" aria-hidden="true"></div>
+    <div class="account-vignette" aria-hidden="true"></div>
+    <div class="account-wrap">
+      <div class="account-panel">
+        <div class="account-head">
+          <img id="account-hero-img" src="assets/account_crest.png" alt="Stemma di Kharven" class="account-hero-img" onerror="this.style.display='none'">
+          <div class="account-kicker">KHARVEN · ARCHIVIO DEL TRONO</div>
+          <h2 id="account-title" class="account-title">Account &amp; Cloud Sync</h2>
+          <p id="account-subtitle" class="account-subtitle">Sincronizza salvataggi, slot, galleria e trofei tra PC e telefono.</p>
+        </div>
+
+        <div id="account-tabs" class="account-tabs">
+          <button type="button" class="acc-tab active" data-acc-tab="login">Accedi</button>
+          <button type="button" class="acc-tab" data-acc-tab="signup">Crea profilo</button>
+          <button type="button" class="acc-tab" data-acc-tab="recover">Recupera</button>
+        </div>
+
+        <!-- VIEW: LOGIN -->
+        <form id="acc-view-login" class="acc-view">
+          <label class="acc-label" for="acc-login-email">Email</label>
+          <input type="email" id="acc-login-email" class="cloud-input" placeholder="nome@esempio.com" autocomplete="email" required>
+          <label class="acc-label" for="acc-login-pass">Password</label>
+          <input type="password" id="acc-login-pass" class="cloud-input" placeholder="La tua password" autocomplete="current-password" required>
+          <div class="acc-actions">
+            <button type="submit" class="btn-crimson acc-submit">Accedi al Cloud</button>
+            <button type="button" id="acc-go-recover" class="btn-sm acc-link-btn">Password dimenticata?</button>
+          </div>
+        </form>
+
+        <!-- VIEW: SIGNUP -->
+        <form id="acc-view-signup" class="acc-view hidden">
+          <label class="acc-label" for="acc-signup-email">Email</label>
+          <input type="email" id="acc-signup-email" class="cloud-input" placeholder="nome@esempio.com" autocomplete="email" required>
+          <label class="acc-label" for="acc-signup-pass">Password (min. 6 caratteri)</label>
+          <input type="password" id="acc-signup-pass" class="cloud-input" placeholder="Crea una password sicura" autocomplete="new-password" minlength="6" required>
+          <label class="acc-label" for="acc-signup-pass2">Conferma Password</label>
+          <input type="password" id="acc-signup-pass2" class="cloud-input" placeholder="Ripeti la password" autocomplete="new-password" minlength="6" required>
+          <div class="acc-actions">
+            <button type="submit" class="btn-sm ok acc-submit">Crea Profilo Cloud</button>
+          </div>
+        </form>
+
+        <!-- VIEW: RECOVER -->
+        <form id="acc-view-recover" class="acc-view hidden">
+          <p class="muted" style="font-size:12.5px;margin:0 0 6px">Inserisci l'email del tuo profilo: ti invieremo un link sicuro per impostare una nuova password.</p>
+          <label class="acc-label" for="acc-recover-email">Email account</label>
+          <input type="email" id="acc-recover-email" class="cloud-input" placeholder="nome@esempio.com" autocomplete="email" required>
+          <div class="acc-actions">
+            <button type="submit" class="btn-crimson acc-submit">Invia link di recupero</button>
+            <button type="button" id="acc-back-login" class="btn-sm acc-link-btn">Torna all'accesso</button>
+          </div>
+        </form>
+
+        <!-- VIEW: RESET PASSWORD (from email link #access_token=...&type=recovery) -->
+        <form id="acc-view-reset" class="acc-view hidden">
+          <p class="muted" style="font-size:12.5px;margin:0 0 6px">Link di recupero verificato. Scegli ora la nuova password del tuo account.</p>
+          <label class="acc-label" for="acc-reset-pass">Nuova Password (min. 6 caratteri)</label>
+          <input type="password" id="acc-reset-pass" class="cloud-input" placeholder="Nuova password" autocomplete="new-password" minlength="6" required>
+          <label class="acc-label" for="acc-reset-pass2">Conferma Nuova Password</label>
+          <input type="password" id="acc-reset-pass2" class="cloud-input" placeholder="Ripeti la nuova password" autocomplete="new-password" minlength="6" required>
+          <div class="acc-actions">
+            <button type="submit" class="btn-sm ok acc-submit">Salva Nuova Password</button>
+          </div>
+        </form>
+
+        <!-- VIEW: CONNECTED PROFILE -->
+        <div id="acc-view-profile" class="acc-view hidden">
+          <div class="acc-profile-box">
+            <div class="m-row">
+              <span>Account connesso</span>
+              <span class="pill-gold" id="acc-profile-email">-</span>
+            </div>
+            <div class="cloud-status" id="acc-profile-status">Stato: Pronto</div>
+          </div>
+          <div class="chip-row">
+            <button type="button" class="btn-sm ok" id="acc-btn-push">⬆ Salva su Cloud</button>
+            <button type="button" class="btn-sm" id="acc-btn-pull">⬇ Scarica da Cloud</button>
+            <button type="button" class="btn-sm danger" id="acc-btn-logout">Esci</button>
+          </div>
+        </div>
+
+        <div id="acc-msg" class="acc-msg hidden" role="status"></div>
+
+        <div class="account-footer">
+          <button type="button" id="btn-account-back" class="btn-sm">← Continua in locale / Chiudi</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= CHARACTER CREATION SCREEN ================= -->
+  <section id="screen-start" class="screen-start hidden">
+    <div class="start-card">
+      <div class="start-crest"><img class="start-crest-img" src="assets/account_crest.png" alt="" onerror="this.remove()">⚔</div>
+      <div class="start-eyebrow">CREAZIONE PROTAGONISTA · KHARVEN v2.2</div>
+      <h1 class="start-title">KHARVEN</h1>
+      <p class="start-sub">Il Trono d'Ossidiana — La Camera di Ottavia</p>
+
+      <div id="continue-wrap" class="hidden">
+        <button id="btn-continue" type="button" class="btn-gold-outline w-full">
+          <span>Continua Partita Salvata</span>
+          <small id="continue-meta"></small>
+        </button>
+      </div>
+
+      <div id="pg-preview" class="pg-preview">
+        <span id="pg-preview-fallback" class="pg-preview-fallback">⚔</span>
+        <img id="pg-preview-img" class="pg-preview-img" alt="Anteprima protagonista" hidden>
+        <span id="pg-preview-lbl" class="pg-preview-lbl">Il ritratto si aggiorna con Genere e Classe</span>
+      </div>
+
+      <form id="form-new-game" class="start-form" autocomplete="off">
+        <div class="form-row">
+          <label for="in-name">Nome del Protagonista</label>
+          <input id="in-name" type="text" maxlength="22" value="Vesper" required />
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label>Genere (Anatomia Reale)</label>
+            <div class="seg seg-3" data-seg="genere">
+              <button type="button" class="seg-opt active" data-val="uomo">Uomo</button>
+              <button type="button" class="seg-opt" data-val="donna">Donna</button>
+              <button type="button" class="seg-opt" data-val="futa">Futa</button>
+            </div>
+          </div>
+          <div class="form-row">
+            <label>Inclinazione (Stance)</label>
+            <div class="seg seg-3" data-seg="orientamento">
+              <button type="button" class="seg-opt" data-val="dom">Dom</button>
+              <button type="button" class="seg-opt active" data-val="switch">Switch</button>
+              <button type="button" class="seg-opt" data-val="sub">Sub</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label>Attrazione Sessuale (adatta Sera, PNG, Clienti &amp; Mercato)</label>
+          <div class="seg seg-3" data-seg="attrazione">
+            <button type="button" class="seg-opt active" data-val="etero">Etero</button>
+            <button type="button" class="seg-opt" data-val="bisex">Bisex</button>
+            <button type="button" class="seg-opt" data-val="gay">Gay</button>
+          </div>
+        </div>
+
+        <div class="form-row v2-pref-box">
+          <label class="v2-chk"><input type="checkbox" id="in-cnc" /> <span><b>Consenso CNC / Entrambi i Generi</b> <small>Se attivo, nemici di genere non preferito forzano atti sessuali (soprattutto in sconfitta). Se spento, solo botte/armi/BDSM non sessuale.</small></span></label>
+          <label class="v2-chk"><input type="checkbox" id="in-allow-femboy" checked /> <span><b>Includi Femboy / Sissy</b> <small>Sblocca archetipi Femboy al mercato e il percorso di femminilizzazione.</small></span></label>
+          <label class="v2-chk"><input type="checkbox" id="in-allow-futa" /> <span><b>Includi Futa</b> <small>Seno, pene e palle (senza vagina) per PNG, schiave e forma di Sera.</small></span></label>
+        </div>
+
+        <div class="form-row">
+          <label>Classe / Volontà Iniziale (6 Classi)</label>
+          <div class="class-grid class-grid-6" id="class-grid">
+            <button type="button" class="cls-card active" data-cls="ombra"><b>Ombra dei Canali</b><span>Agilità &amp; Seduzione</span></button>
+            <button type="button" class="cls-card" data-cls="cavaliere"><b>Cavaliere d'Ossidiana</b><span>Forza &amp; Armatura</span></button>
+            <button type="button" class="cls-card" data-cls="arcanista"><b>Arcanista del Marchio</b><span>Magia &amp; Vincoli</span></button>
+            <button type="button" class="cls-card" data-cls="devoto"><b>Devoto delle Catene</b><span>Alto EP &amp; BDSM</span></button>
+            <button type="button" class="cls-card" data-cls="inquisitore"><b>Inquisitore del Ferro</b><span>Dominio &amp; Timore</span></button>
+            <button type="button" class="cls-card" data-cls="cortigiano"><b id="cls-cort-lbl">Cortigiano / Sissy</b><span id="cls-cort-sub">Carisma &amp; Mance</span></button>
+          </div>
+          <div id="cls-detail-box" class="cls-detail-box"></div>
+        </div>
+
+        <button type="submit" class="btn-crimson w-full">Svegliati nella Stanza 3 →</button>
+        <div class="start-footer-btns">
+          <button type="button" id="btn-back-to-title" class="btn-ghost">← Schermata Principale</button>
+          <button type="button" id="btn-start-settings" class="btn-ghost">⚙ Impostazioni</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= MAIN RPG HUB SHELL ================= -->
+  <div id="screen-game" class="hub-shell hidden">
+    <header class="hub-topbar">
+      <!-- MOBILE-ONLY COMPACT 1-ROW HUD (TAP TO EXPAND FULL DRAWER) -->
+      <div id="mob-hud-mini" class="mob-hud-mini" role="button" tabindex="0" aria-label="Tocca per espandere tutte le barre">
+        <div class="mhm-left">
+          <strong id="mhm-name">Vesper</strong>
+          <span id="mhm-lv" class="mhm-lv">Lv.1</span>
+          <span id="mhm-time" class="mhm-time">22:30</span>
+        </div>
+        <div class="mhm-stats">
+          <span class="mhm-pill is-hp">❤ <b id="mhm-hp">100</b></span>
+          <span class="mhm-pill is-lib">🔥 <b id="mhm-lib">0</b></span>
+          <span class="mhm-pill is-ene">⚡ <b id="mhm-ene">100%</b></span>
+          <span class="mhm-pill is-oro">🪙 <b id="mhm-oro">35</b></span>
+        </div>
+        <span id="mhm-chev" class="mhm-chev">▾</span>
+      </div>
+
+      <div class="top-id-row">
+        <div class="top-pg">
+          <span class="pg-avatar" id="pg-avatar" title="Protagonista"><span id="pg-avatar-init">V</span><img id="pg-avatar-img" alt="" hidden></span>
+          <strong id="hud-name">Vesper</strong>
+          <span id="hud-cls" class="pill-muted">Ombra · Lv.1</span>
+          <span id="hud-lv-mob" class="pill-lv-mob">Lv.1</span>
+        </div>
+        <div class="top-loc">
+          <span id="hud-time" class="pill-gold">22:30 · Notte</span>
+          <span id="hud-place" class="hud-place-txt">Stanza 3</span>
+          <button type="button" id="btn-skills-pill" class="pill-pa" title="Ramo Abilità Dinamico (Lv.50) &amp; Punti Abilità">⚡ PA 0</button>
+          <button type="button" id="btn-rep-pill" class="pill-rep" title="Reputazione Bassifondi: Timore vs Fama da Preda">⚔ 0 · 🔥 0</button>
+          <button type="button" id="btn-toggle-stats" class="btn-mobile-fold" title="Mostra/Nascondi Barre">▾</button>
+          <button type="button" id="btn-guide-hint" class="btn-hint-q" title="Indizi e Guida: cosa fare adesso">?</button>
+        </div>
+      </div>
+
+      <div id="hud-collapsible" class="hud-collapsible">
+        <div class="top-stats-grid stats-7">
+          <div class="s-box clickable" data-stat="hp" title="Tocca per dettagli HP"><div class="s-line"><span>HP</span><b id="st-hp">100/100</b></div><div class="s-bar"><i id="bar-hp" class="b-hp"></i></div></div>
+          <div class="s-box clickable" data-stat="mp" title="Tocca per dettagli MP"><div class="s-line"><span>MP</span><b id="st-mp">40/40</b></div><div class="s-bar"><i id="bar-mp" class="b-mp"></i></div></div>
+          <div class="s-box clickable" data-stat="lib" title="Tocca per Voglia &amp; Masturbazione"><div class="s-line"><span>LIB</span><b id="st-lib">0/100</b></div><div class="s-bar"><i id="bar-lib" class="b-lib"></i></div></div>
+          <div class="s-box clickable" data-stat="ene" title="Tocca per Sonno &amp; Fatica"><div class="s-line"><span>ENE</span><b id="st-ene">100%</b></div><div class="s-bar"><i id="bar-ene" class="b-ene"></i></div></div>
+          <div class="s-box clickable" data-stat="ep" title="Tocca per dettagli EP"><div class="s-line"><span>EP</span><b id="st-ep">12</b></div><div class="s-bar"><i id="bar-ep" class="b-ep"></i></div></div>
+          <div class="s-box clickable" data-stat="ds" title="Tocca per dettagli Dom/Sub"><div class="s-line"><span>D/S</span><b id="st-ds">0</b></div><div class="s-bar"><i id="bar-ds" class="b-ds"></i></div></div>
+          <div class="s-box clickable s-oro-box" data-stat="oro" title="Tocca per dettagli Oro"><div class="s-line"><span>ORO</span><b id="st-oro" class="gold-txt">35</b></div><div class="s-bar"><i class="b-oro" style="width:100%"></i></div></div>
+        </div>
+
+        <div id="worn-strip" class="worn-strip hidden" aria-label="Oggetti indossati"></div>
+
+        <div id="sera-bar" class="sera-bar clickable" title="Clicca per aprire la scheda di Sera e richiamarla">
+          <span class="sera-bar-ico" id="sera-bar-ico"><span id="sera-bar-emoji">🦇</span><img id="sera-bar-img" alt="" hidden></span>
+          <span class="sera-bar-main"><b>✦ Sera</b> · <span id="sera-state">Dormiente nel Marchio</span></span>
+          <span id="sera-buff" class="sera-bar-sub muted">Scheda ▸</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- MOBILE-ONLY SINGLE-SCREEN PINNED ENEMY STRIP (ZERO TAB SWITCHING!) -->
+    <div id="mob-enemy-strip" class="mob-enemy-strip hidden" aria-label="Bersagli dello scontro"></div>
+    <div id="mob-combat-tabs" class="mob-combat-tabs hidden">
+      <button type="button" class="mct-btn active" data-mct="arena">⚔ Arena &amp; Mosse</button>
+      <button type="button" class="mct-btn" data-mct="log">📜 Cronaca Lotta</button>
+    </div>
+
+    <main id="hub-stage" class="hub-stage narrative-layout">
+      <!-- LEFT COLUMN (DESKTOP) / TOP FLOW (MOBILE): BANNER + STORY CHRONICLE -->
+      <section id="story-col" class="story-col">
+        <div id="loc-hero" class="loc-hero">
+          <div class="loc-hero-overlay">
+            <div id="loc-zone" class="loc-zone">LA LANTERNA SPENTA</div>
+            <h2 id="loc-title" class="loc-title">Stanza 3 — Sopra la Taverna</h2>
+            <p id="loc-sub" class="loc-sub">Risveglio nei Bassifondi di Kharven</p>
+          </div>
+        </div>
+        <div id="story-feed" class="story-feed" role="log" aria-live="polite"></div>
+      </section>
+
+      <!-- RIGHT COLUMN (DESKTOP) / INLINE BOTTOM FLOW OR ARENA TAB (MOBILE) -->
+      <aside id="action-col" class="action-col">
+        <div id="panel-hub" class="panel-hub">
+          <div class="points-head">
+            <span>Azioni &amp; Punti Interattivi</span>
+            <span id="points-count" class="muted"></span>
+          </div>
+          <div id="points-grid" class="points-grid"></div>
+        </div>
+
+        <div id="panel-node" class="panel-node hidden">
+          <div class="points-head">
+            <span id="node-choices-lbl">Scelte della Scena</span>
+            <span id="node-step-badge" class="pill-gold">Storia</span>
+          </div>
+          <div id="node-choices-grid" class="points-grid"></div>
+        </div>
+
+        <div id="panel-combat" class="panel-combat hidden">
+          <div id="mob-deck-bar" class="mob-deck-bar">
+            <span id="mob-deck-summary" class="mob-deck-summary">⚔ Comandi · Turno 1</span>
+            <button type="button" id="btn-mob-deck-toggle" class="btn-mob-deck-toggle">▾ Riduci Comandi</button>
+          </div>
+          <div class="arena-head">
+            <strong id="arena-title">Scontro</strong>
+            <span id="arena-turn" class="pill-gold">Turno 1</span>
+          </div>
+          <div id="mob-last-turn" class="mob-last-turn hidden" title="Tocca per leggere tutta la cronaca"></div>
+          <div id="arena-player-state" class="arena-player-state"></div>
+          <div id="arena-support-bar" class="arena-support-bar hidden"></div>
+          <div id="arena-party-bar" class="arena-party-bar hidden"></div>
+          <div id="arena-context-bar" class="arena-context-bar hidden"></div>
+          <div class="arena-hint">Tocca un nemico per selezionare il bersaglio:</div>
+          <div id="arena-enemies" class="arena-enemies"></div>
+          <div id="arena-controls" class="arena-controls"></div>
+        </div>
+      </aside>
+    </main>
+
+
+    <!-- CLEAN 5-BUTTON BOTTOM DOCK (PG · SUB · BORSA · VIAGGIO · SISTEMA) -->
+    <nav class="hub-dock dock-5" aria-label="Azioni Rapide">
+      <button type="button" class="dock-btn" data-modal="equip_pg"><b>✦</b><span>PG</span></button>
+      <button type="button" class="dock-btn" data-modal="prigioniere"><b>⛓</b><span>Sub <em id="dock-prig-n">0</em></span></button>
+      <button type="button" class="dock-btn" data-modal="borsa"><b>🎒</b><span>Borsa</span></button>
+      <button type="button" class="dock-btn" data-modal="viaggio"><b>🗺</b><span>Viaggio</span></button>
+      <button type="button" class="dock-btn" data-modal="menu"><b>☰</b><span>Sistema</span></button>
+    </nav>
+  </div>
+
+  <!-- ================= MODAL OVERLAY (NATIVE BOTTOM SHEET ON ANDROID) ================= -->
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <div class="modal-handle" aria-hidden="true"></div>
+      <div class="modal-head">
+        <h3 id="modal-title">Dettagli</h3>
+        <button type="button" id="btn-modal-close" class="modal-close" aria-label="Chiudi">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="audio.js?v=2.2.0"></script>
+  <script src="js/media.js?v=2.2.0"></script>
+  <script src="js/core.js?v=2.2.0"></script>
+  <script src="js/cloud.js?v=2.2.0"></script>
+  <script src="js/clinic.js?v=2.2.0"></script>
+  <script src="js/covo.js?v=2.2.0"></script>
+  <script src="js/story.js?v=2.2.0"></script>
+  <script src="js/combat.js?v=2.2.0"></script>
+  <script src="js/nightlife.js?v=2.2.0"></script>
+  <script src="js/ui_init.js?v=2.2.0"></script>
+</body>
+</html>

@@ -1,0 +1,2570 @@
+{
+  "meta": {
+    "titolo": "KHARVEN v2.2 — Il Trono d'Ossidiana",
+    "capitolo": 1,
+    "sottotitolo": "Capitolo I Definitivo — Giorno/Notte Reale, Fossa, Bisca & Club",
+    "hub_iniziale": "stanza_ottavia"
+  },
+  "mosse_base": [
+    {
+      "id": "colpo_lama",
+      "cat": "fisico",
+      "nome": "Colpo Rapido",
+      "mp": 0,
+      "tipo": "Fisico",
+      "hp": 15,
+      "lib": 0,
+      "desc": "Affondo diretto d'arma o pugno."
+    },
+    {
+      "id": "carezza_calda",
+      "cat": "erotico",
+      "nome": "Tocco Provocante",
+      "mp": 0,
+      "tipo": "Piacere",
+      "hp": 4,
+      "lib": 18,
+      "prepara": true,
+      "desc": "Alza la Libido e prepara il corpo del bersaglio."
+    },
+    {
+      "id": "presa_polsi",
+      "cat": "bdsm",
+      "nome": "Presa di Vincolo",
+      "mp": 6,
+      "tipo": "Vincolo",
+      "hp": 10,
+      "lib": 12,
+      "stato": {
+        "nome": "Legato",
+        "turni": 2,
+        "prob": 75
+      },
+      "desc": "Blocca il bersaglio per 2 turni (75%)."
+    },
+    {
+      "id": "catene_ombra",
+      "cat": "magia",
+      "nome": "Catene d'Ossidiana",
+      "mp": 9,
+      "tipo": "Vincolo",
+      "hp": 16,
+      "lib": 14,
+      "stato": {
+        "nome": "Legato",
+        "turni": 2,
+        "prob": 85
+      },
+      "desc": "Evoca maglie d'ombra dal Marchio Spezzato."
+    },
+    {
+      "id": "sguardo_trono",
+      "cat": "magia",
+      "nome": "Decreto del Trono",
+      "mp": 8,
+      "tipo": "Sacro",
+      "hp": 19,
+      "lib": 10,
+      "defDown": 3,
+      "desc": "Spezza la difesa nemica con l'eco del tuo passato."
+    },
+    {
+      "id": "strappa_abiti",
+      "cat": "fisico",
+      "nome": "Strappa & Slaccia Abiti",
+      "mp": 0,
+      "tipo": "Fisico",
+      "hp": 8,
+      "lib": 8,
+      "strip": true,
+      "desc": "Strappa o slaccia gli abiti del bersaglio (Coperto → Scomposto → Esposto)."
+    },
+    {
+      "id": "spazzata_tattica",
+      "cat": "fisico",
+      "nome": "Spazzata Sbilanciante",
+      "mp": 4,
+      "tipo": "Fisico",
+      "hp": 11,
+      "lib": 0,
+      "sbilancia": true,
+      "desc": "Sbilancia il bersaglio spezzando le sue combo per 1 turno."
+    }
+  ],
+  "mosse_sbloccabili": {
+    "schiaffo_dominio": {
+      "id": "schiaffo_dominio",
+      "cat": "bdsm",
+      "nome": "Schiaffo di Dominio",
+      "mp": 5,
+      "tipo": "Piacere",
+      "hp": 11,
+      "lib": 22,
+      "stato": {
+        "nome": "Shock",
+        "turni": 1,
+        "prob": 50
+      },
+      "desc": "Schiocco secco che umilia, stordisce e accende la Libido."
+    },
+    "bavaglio_silenzio": {
+      "id": "bavaglio_silenzio",
+      "cat": "bdsm",
+      "nome": "Bavaglio del Silenzio",
+      "mp": 7,
+      "tipo": "Vincolo",
+      "hp": 7,
+      "lib": 20,
+      "stato": {
+        "nome": "Imbavagliato",
+        "turni": 2,
+        "prob": 85
+      },
+      "desc": "Zittisce il bersaglio impedendo magie e comandi vocali."
+    },
+    "frustata_canale": {
+      "id": "frustata_canale",
+      "cat": "fisico",
+      "nome": "Frustata Incrociata",
+      "mp": 6,
+      "tipo": "Fisico",
+      "hp": 22,
+      "lib": 14,
+      "desc": "Doppio colpo pesante appreso dai Mastini del Canale."
+    },
+    "morso_collo": {
+      "id": "morso_collo",
+      "cat": "erotico",
+      "nome": "Morso e Respiro Caldo",
+      "mp": 6,
+      "tipo": "Piacere",
+      "hp": 6,
+      "lib": 28,
+      "prepara": true,
+      "desc": "Impenna la Libido e lascia il bersaglio vulnerabile."
+    },
+    "onda_eclissi": {
+      "id": "onda_eclissi",
+      "cat": "magia",
+      "nome": "Onda dell'Eclissi",
+      "mp": 12,
+      "tipo": "Piacere",
+      "hp": 14,
+      "lib": 30,
+      "aoe": true,
+      "desc": "Colpisce TUTTI i nemici in campo con un'onda di calore oscuro."
+    },
+    "spinta_sottomissione": {
+      "id": "spinta_sottomissione",
+      "cat": "bdsm",
+      "nome": "Sottomissione Forzata",
+      "mp": 10,
+      "tipo": "Vincolo",
+      "hp": 24,
+      "lib": 32,
+      "desc": "Devastante su bersagli già Preparati o Legati."
+    },
+    "sub_facefuck": {
+      "id": "sub_facefuck",
+      "cat": "erotico",
+      "nome": "Facefuck Brutale (Deep Throat)",
+      "mp": 7,
+      "tipo": "Piacere",
+      "hp": 8,
+      "lib": 30,
+      "stato": {
+        "nome": "Imbavagliato",
+        "turni": 2,
+        "prob": 80
+      },
+      "desc": "[Nira Lv.5] Blocca la testa del bersaglio e gli/le sfonda la gola (Imbavagliato 2t + alta Libido)."
+    },
+    "sub_facesit_suffocate": {
+      "id": "sub_facesit_suffocate",
+      "cat": "erotico",
+      "nome": "Soffocamento tra le Cosce",
+      "mp": 10,
+      "tipo": "Piacere",
+      "hp": 14,
+      "lib": 38,
+      "sbilancia": true,
+      "desc": "[Nira Lv.10] Inchioda il bersaglio sotto il tuo sesso togliendogli aria e difese."
+    },
+    "sub_mano_lesta": {
+      "id": "sub_mano_lesta",
+      "cat": "erotico",
+      "nome": "Mano Lesta nell'Inguine",
+      "mp": 5,
+      "tipo": "Piacere",
+      "hp": 5,
+      "lib": 26,
+      "strip": true,
+      "desc": "[Vex Lv.5] Infila la mano sotto gli abiti slacciandoli e accendendo subito la Libido."
+    },
+    "sub_spanking_raffica": {
+      "id": "sub_spanking_raffica",
+      "cat": "bdsm",
+      "nome": "Spanking a Raffica",
+      "mp": 8,
+      "tipo": "Vincolo",
+      "hp": 14,
+      "lib": 32,
+      "stato": {
+        "nome": "Shock",
+        "turni": 1,
+        "prob": 75
+      },
+      "desc": "[Vex Lv.10] Raffica fulminea sulle natiche scoperte: Shock + alta Libido."
+    },
+    "sub_doggy_brutal": {
+      "id": "sub_doggy_brutal",
+      "cat": "erotico",
+      "nome": "Sfondamento da Dietro (Doggy)",
+      "mp": 8,
+      "tipo": "Piacere",
+      "hp": 16,
+      "lib": 34,
+      "desc": "[Rossa Lv.5] Piega il bersaglio in avanti travolgendolo con spinte brutali."
+    },
+    "sub_fisting_anale": {
+      "id": "sub_fisting_anale",
+      "cat": "bdsm",
+      "nome": "Fisting Anale Forzato",
+      "mp": 12,
+      "tipo": "Piacere",
+      "hp": 18,
+      "lib": 46,
+      "defDown": 5,
+      "stato": {
+        "nome": "Shock",
+        "turni": 1,
+        "prob": 85
+      },
+      "desc": "[Rossa Lv.10] Dilatazione estrema: enorme Libido, -5 DEF e Shock!"
+    },
+    "sub_fruste_umide": {
+      "id": "sub_fruste_umide",
+      "cat": "bdsm",
+      "nome": "Pioggia di Frustate Umide",
+      "mp": 7,
+      "tipo": "Vincolo",
+      "hp": 18,
+      "lib": 24,
+      "strip": true,
+      "desc": "[Kora Lv.5] Tre schiocchi calibrati che strappano gli abiti e bruciano la pelle."
+    },
+    "sub_doppia_pen": {
+      "id": "sub_doppia_pen",
+      "cat": "erotico",
+      "nome": "Doppia Penetrazione (con Sera)",
+      "mp": 14,
+      "tipo": "Piacere",
+      "hp": 22,
+      "lib": 52,
+      "desc": "[Kora Lv.10] Assalto combinato su entrambi gli accessi: manda quasi subito Al Culmine!"
+    },
+    "sub_perq_invasiva": {
+      "id": "sub_perq_invasiva",
+      "cat": "bdsm",
+      "nome": "Perquisizione Invasiva",
+      "mp": 7,
+      "tipo": "Vincolo",
+      "hp": 9,
+      "lib": 28,
+      "strip": true,
+      "stato": {
+        "nome": "Legato",
+        "turni": 1,
+        "prob": 75
+      },
+      "desc": "[Leda Lv.5] Blocca, sveste e fruga a fondo il bersaglio (Legato 1t)."
+    },
+    "sub_inquisizione_lock": {
+      "id": "sub_inquisizione_lock",
+      "cat": "bdsm",
+      "nome": "Sigillo d'Inquisizione",
+      "mp": 11,
+      "tipo": "Vincolo",
+      "hp": 16,
+      "lib": 36,
+      "stato": {
+        "nome": "Legato",
+        "turni": 2,
+        "prob": 90
+      },
+      "desc": "[Leda Lv.10] Blocca completamente il nemico per 2 turni con enorme pressione."
+    },
+    "sub_mungitura_pro": {
+      "id": "sub_mungitura_pro",
+      "cat": "erotico",
+      "nome": "Mungitura Prostatica / Punto G",
+      "mp": 7,
+      "tipo": "Piacere",
+      "hp": 6,
+      "lib": 36,
+      "prepara": true,
+      "desc": "[Vael Lv.5] Tocco interno chirurgico che fa esplodere la Libido."
+    },
+    "sub_edging_implacabile": {
+      "id": "sub_edging_implacabile",
+      "cat": "erotico",
+      "nome": "Edging Implacabile",
+      "mp": 9,
+      "tipo": "Piacere",
+      "hp": 8,
+      "lib": 42,
+      "defDown": 4,
+      "desc": "[Vael Lv.10] Porta il nemico sul filo distruggendone la difesa (-4 DEF)."
+    },
+    "sub_ginocchio_sub": {
+      "id": "sub_ginocchio_sub",
+      "cat": "bdsm",
+      "nome": "Sottomissione in Ginocchio",
+      "mp": 6,
+      "tipo": "Vincolo",
+      "hp": 10,
+      "lib": 28,
+      "sbilancia": true,
+      "desc": "[Loren Lv.5] Piega il nemico sulle ginocchia spezzandone la guardia."
+    },
+    "sub_gola_profonda_max": {
+      "id": "sub_gola_profonda_max",
+      "cat": "erotico",
+      "nome": "Gola Profonda Estrema",
+      "mp": 11,
+      "tipo": "Piacere",
+      "hp": 12,
+      "lib": 44,
+      "stato": {
+        "nome": "Imbavagliato",
+        "turni": 2,
+        "prob": 90
+      },
+      "desc": "[Loren Lv.10] Sfondamento orale spietato: Imbavagliato 2t e Libido massima."
+    },
+    "sub_guinzaglio_t": {
+      "id": "sub_guinzaglio_t",
+      "cat": "bdsm",
+      "nome": "Guinzaglio Corto & Strattone",
+      "mp": 6,
+      "tipo": "Vincolo",
+      "hp": 12,
+      "lib": 22,
+      "sbilancia": true,
+      "stato": {
+        "nome": "Legato",
+        "turni": 1,
+        "prob": 80
+      },
+      "desc": "[Kuro Lv.5] Trascina il bersaglio per il collo togliendogli l'equilibrio."
+    },
+    "sub_pet_quattro_zampe": {
+      "id": "sub_pet_quattro_zampe",
+      "cat": "bdsm",
+      "nome": "Umiliazione da Pet",
+      "mp": 10,
+      "tipo": "Piacere",
+      "hp": 14,
+      "lib": 40,
+      "defDown": 4,
+      "desc": "[Kuro Lv.10] Piega il nemico a quattro zampe distruggendone l'orgoglio (-4 DEF)."
+    },
+    "sub_morso_redini": {
+      "id": "sub_morso_redini",
+      "cat": "bdsm",
+      "nome": "Morso & Redini Strette",
+      "mp": 7,
+      "tipo": "Vincolo",
+      "hp": 14,
+      "lib": 24,
+      "stato": {
+        "nome": "Imbavagliato",
+        "turni": 2,
+        "prob": 85
+      },
+      "desc": "[Elena Lv.5] Silenzia il bersaglio controllandone la testa con le redini."
+    },
+    "sub_cavalcata_soma": {
+      "id": "sub_cavalcata_soma",
+      "cat": "fisico",
+      "nome": "Cavalcata da Soma (Sfinimento)",
+      "mp": 10,
+      "tipo": "Fisico",
+      "hp": 26,
+      "lib": 30,
+      "sbilancia": true,
+      "desc": "[Elena Lv.10] Sottomette e monta il bersaglio fino a svuotarlo di forze."
+    },
+    "sub_speculum_open": {
+      "id": "sub_speculum_open",
+      "cat": "bdsm",
+      "nome": "Dilatazione da Speculum",
+      "mp": 8,
+      "tipo": "Vincolo",
+      "hp": 10,
+      "lib": 32,
+      "strip": true,
+      "defDown": 4,
+      "desc": "[Mira Lv.5] Espone e apre il bersaglio togliendogli ogni protezione."
+    },
+    "sub_estim_scarica": {
+      "id": "sub_estim_scarica",
+      "cat": "magia",
+      "nome": "Scarica Clinica E-Stim",
+      "mp": 11,
+      "tipo": "Piacere",
+      "hp": 18,
+      "lib": 42,
+      "stato": {
+        "nome": "Shock",
+        "turni": 1,
+        "prob": 85
+      },
+      "desc": "[Mira Lv.10] Elettrostimolazione interna che manda in spasmo i nervi!"
+    },
+    "sub_double_anal": {
+      "id": "sub_double_anal",
+      "cat": "bdsm",
+      "nome": "Doppio Anale Estremo (Master)",
+      "mp": 15,
+      "tipo": "Piacere",
+      "hp": 26,
+      "lib": 60,
+      "defDown": 6,
+      "stato": {
+        "nome": "Shock",
+        "turni": 2,
+        "prob": 90
+      },
+      "desc": "[Master 12 Step] Tecnica estrema appresa col Doppio Anale: manda quasi istantaneamente Al Culmine (-6 DEF, Shock 2t)!"
+    },
+    "sub_lyssa_frusta": {
+      "id": "sub_lyssa_frusta",
+      "cat": "bdsm",
+      "nome": "Schiocco del Pizzo",
+      "mp": 7,
+      "tipo": "Vincolo",
+      "hp": 15,
+      "lib": 28,
+      "strip": true,
+      "desc": "[Lyssa Lv.5] Frustata secca che strappa gli abiti e brucia le cosce."
+    },
+    "sub_lyssa_panca": {
+      "id": "sub_lyssa_panca",
+      "cat": "bdsm",
+      "nome": "Disciplina della Panca",
+      "mp": 11,
+      "tipo": "Vincolo",
+      "hp": 18,
+      "lib": 42,
+      "stato": {
+        "nome": "Legato",
+        "turni": 2,
+        "prob": 85
+      },
+      "desc": "[Lyssa Lv.10] Piega e blocca il nemico per 2 turni sotto una scarica di colpi."
+    },
+    "sub_mirella_inc": {
+      "id": "sub_mirella_inc",
+      "cat": "magia",
+      "nome": "Incenso dell'Eclissi",
+      "mp": 9,
+      "tipo": "Ombra",
+      "hp": 8,
+      "lib": 34,
+      "aoe": true,
+      "desc": "[Mirella Lv.5] Nube afrodisiaca ad AREA che accende la Libido di tutti i nemici!"
+    },
+    "sub_mirella_altare": {
+      "id": "sub_mirella_altare",
+      "cat": "magia",
+      "nome": "Rito dell'Altare Profano",
+      "mp": 13,
+      "tipo": "Ombra",
+      "hp": 16,
+      "lib": 48,
+      "defDown": 5,
+      "desc": "[Mirella Lv.10] Incanto d'ombra e piacere che sbriciola la difesa nemica (-5 DEF)."
+    },
+    "sub_sable_morso": {
+      "id": "sub_sable_morso",
+      "cat": "fisico",
+      "nome": "Morso Selvaggio al Collo",
+      "mp": 6,
+      "tipo": "Fisico",
+      "hp": 20,
+      "lib": 24,
+      "sbilancia": true,
+      "desc": "[Sable Lv.5] Assalto feroce al collo che sbilancia e infiamma il bersaglio."
+    },
+    "sub_sable_calore": {
+      "id": "sub_sable_calore",
+      "cat": "erotico",
+      "nome": "Monta Animale Senza Freni",
+      "mp": 12,
+      "tipo": "Piacere",
+      "hp": 18,
+      "lib": 50,
+      "desc": "[Sable Lv.10] Furia carnale che travolge il bersaglio portandolo subito al limite!"
+    },
+    "sub_yvette_sigillo": {
+      "id": "sub_yvette_sigillo",
+      "cat": "magia",
+      "nome": "Anello Runico di Velluto",
+      "mp": 9,
+      "tipo": "Ombra",
+      "hp": 12,
+      "lib": 38,
+      "stato": {
+        "nome": "Shock",
+        "turni": 1,
+        "prob": 85
+      },
+      "desc": "[Yvette Lv.5] Scarica d'élite della Corte che manda in spasmo il bersaglio."
+    },
+    "sub_yvette_velluto": {
+      "id": "sub_yvette_velluto",
+      "cat": "erotico",
+      "nome": "Estasi della Corte di Velluto",
+      "mp": 15,
+      "tipo": "Piacere",
+      "hp": 16,
+      "lib": 58,
+      "defDown": 5,
+      "desc": "[Yvette Lv.10] Arte suprema della Corte: manda quasi istantaneamente Al Culmine!"
+    },
+    "sub_zara_forbice": {
+      "id": "sub_zara_forbice",
+      "cat": "erotico",
+      "nome": "Forbice Oliata della Vipera",
+      "mp": 8,
+      "tipo": "Piacere",
+      "hp": 10,
+      "lib": 36,
+      "sbilancia": true,
+      "desc": "[Zara Lv.5] Chiude la testa o i fianchi del nemico tra cosce lucide d'olio (Sbilancia + alta Libido)."
+    },
+    "sub_zara_veleno": {
+      "id": "sub_zara_veleno",
+      "cat": "erotico",
+      "nome": "Bacio Velenoso della Fossa",
+      "mp": 13,
+      "tipo": "Piacere",
+      "hp": 14,
+      "lib": 54,
+      "defDown": 5,
+      "desc": "[Zara Lv.10] Presa nuda e spietata che manda quasi subito Al Culmine (-5 DEF)."
+    },
+    "sub_astrid_presa": {
+      "id": "sub_astrid_presa",
+      "cat": "fisico",
+      "nome": "Spezzaguardia della Valchiria",
+      "mp": 8,
+      "tipo": "Fisico",
+      "hp": 28,
+      "lib": 16,
+      "strip": true,
+      "desc": "[Astrid Lv.5] Carica brutale che strappa gli abiti e spezza l'armatura nemica."
+    },
+    "sub_astrid_trono": {
+      "id": "sub_astrid_trono",
+      "cat": "bdsm",
+      "nome": "Dominio della Sabbia Rossa",
+      "mp": 14,
+      "tipo": "Vincolo",
+      "hp": 24,
+      "lib": 48,
+      "stato": {
+        "nome": "Legato",
+        "turni": 2,
+        "prob": 90
+      },
+      "desc": "[Astrid Lv.10] Schiaccia e immobilizza il bersaglio per 2 turni sotto il tuo stivale!"
+    }
+  },
+  "collezionabili": {
+    "galleria": [
+      {
+        "id": "gal_sera_camera",
+        "titolo": "Risveglio di Sera",
+        "file": "gallery_06.jpg",
+        "desc": "L'Ombra Vincolata si manifesta in carne e ossa nella Stanza 3."
+      },
+      {
+        "id": "gal_rossa",
+        "titolo": "Rossa sul Sale",
+        "file": "gallery_01.jpg",
+        "desc": "La tagliagole dei Mastini piegata tra le casse del Magazzino."
+      },
+      {
+        "id": "gal_bagni",
+        "titolo": "Vapore ai Bagni di Cenere",
+        "file": "gallery_05.jpg",
+        "desc": "Dominio o resa nelle vasche termali dei Bassifondi."
+      },
+      {
+        "id": "gal_vael",
+        "titolo": "Vael in Castità",
+        "file": "gallery_03.jpg",
+        "desc": "Il femboy liberato (o reclamato) nei Bagni di Cenere."
+      },
+      {
+        "id": "gal_ponte",
+        "titolo": "Perquisizione sul Ponte",
+        "file": "gallery_02.jpg",
+        "desc": "Leda l'Inquisitrice sulle pietre del Ponte delle Chiuse."
+      },
+      {
+        "id": "gal_tenda",
+        "titolo": "Notte Calda in Tenda",
+        "file": "gallery_12.jpg",
+        "desc": "Sessione privata o di gruppo sotto il telo dell'accampamento."
+      },
+      {
+        "id": "gal_marrok",
+        "titolo": "Caduta del Capo Mastino",
+        "file": "gallery_10.jpg",
+        "desc": "Il primo dei Quattro Sigilli strappato sulla Darsena."
+      },
+      {
+        "id": "gal_ambulatorio",
+        "titolo": "Visita all'Ambulatorio della Cerusica",
+        "file": "gallery_08.jpg",
+        "desc": "Lettino con staffe, speculum in acciaio e procedure cliniche di Dottoressa Vespera."
+      },
+      {
+        "id": "gal_sera_vendetta",
+        "titolo": "La Rivolta di Sera (Demone del Marchio)",
+        "file": "gallery_09.jpg",
+        "desc": "Quando Sera in forma demoniaca decide di prendere il comando e legarti con i suoi giocattoli."
+      },
+      {
+        "id": "gal_pet_pony",
+        "titolo": "Parata Petplay & Ponyplay in Piazza",
+        "file": "gallery_07.jpg",
+        "desc": "Passeggiata al guinzaglio e soma da pony tra i canali di Kharven."
+      }
+    ],
+    "trofei": [
+      {
+        "id": "tr_taverna",
+        "titolo": "Debito di Ottavia Saldato",
+        "file": "trophy_01.jpg",
+        "desc": "Hai liberato la Lanterna Spenta dagli strozzini."
+      },
+      {
+        "id": "tr_rossa",
+        "titolo": "Pugnale di Rossa",
+        "file": "trophy_02.jpg",
+        "desc": "Hai ripulito il Magazzino del Sale."
+      },
+      {
+        "id": "tr_bagni",
+        "titolo": "Chiave dei Bagni di Cenere",
+        "file": "trophy_03.jpg",
+        "desc": "Hai domato i mercenari delle vasche termali."
+      },
+      {
+        "id": "tr_ponte",
+        "titolo": "Manette del Ponte delle Chiuse",
+        "file": "trophy_04.jpg",
+        "desc": "Hai abbattuto la dogana corrotta."
+      },
+      {
+        "id": "tr_marrok",
+        "titolo": "Sigillo dei Bassifondi",
+        "file": "trophy_05.jpg",
+        "desc": "Hai sconfitto Marrok e aperto la salita verso la Corte di Velluto."
+      },
+      {
+        "id": "tr_corvus",
+        "nome": "Frusta Spezzata di Ser Corvus",
+        "desc": "Hai completato la Taglia d'Élite Lv.5 conquistando la Torre di Guardia Nord!"
+      },
+      {
+        "id": "tr_fossa_re",
+        "nome": "Corona di Ferro della Fossa Clandestina",
+        "desc": "Hai battuto Re Vargo nella sabbia rossa diventando Campione Indiscusso della Fossa Clandestina!"
+      }
+    ],
+    "reliquie": [
+      {
+        "id": "rel_collare",
+        "titolo": "Marchio d'Acciaio Spezzato",
+        "file": "relic_01.jpg",
+        "desc": "Il collare spezzato con cui ti sei svegliato nella camera di Ottavia."
+      },
+      {
+        "id": "rel_lettera_ottavia",
+        "titolo": "Biglietto di Ottavia",
+        "file": "relic_03.jpg",
+        "desc": "Le prime parole che ti hanno accolto a Kharven."
+      },
+      {
+        "id": "rel_registro_sale",
+        "titolo": "Registro dei Carichi Rubati",
+        "file": "relic_04.jpg",
+        "desc": "Prova i legami tra i Mastini del Canale e la Corte di Velluto."
+      },
+      {
+        "id": "rel_chiave_castita",
+        "titolo": "Chiavetta d'Argento di Vael",
+        "file": "relic_07.jpg",
+        "desc": "Sottile chiave runica forgiata dalla Forgia delle Catene."
+      },
+      {
+        "id": "rel_sigillo_bassifondi",
+        "titolo": "Primo Sigillo d'Ossidiana",
+        "file": "relic_06.jpg",
+        "desc": "Un quarto della chiave necessaria per salire al Trono d'Ossidiana."
+      },
+      {
+        "id": "rel_lettera_convoglio",
+        "nome": "Lettera di Convoglio della Corte di Velluto",
+        "desc": "Ordine sigillato strappato a Ser Corvus sulla Torre Nord: apre i segreti dei convogli verso il Capitolo 2 — La Corte di Velluto."
+      }
+    ]
+  },
+  "scontri": {
+    "rissa_taverna": {
+      "id": "rissa_taverna",
+      "nome": "Due Strozzini dei Mastini",
+      "descrizione": "Due sgherri dei Mastini del Canale rovesciano un tavolo della taverna e si avventano su di te ridendo: uno impugna una mazza ferrata, l'altro un frustino corto da recupero crediti.",
+      "ricompense": {
+        "xp": 55,
+        "oro": 35
+      },
+      "flag_vittoria": "rissa_taverna_vinta",
+      "trofeo": "tr_taverna",
+      "esito_vittoria": "I due strozzini finiscono fuori dalla porta nel fango tra gli applausi della sala. Ottavia ti lancia 30 monete d'oro: «Così si fa! Ora sai che aria tira qui giù.»",
+      "esito_sconfitta": "I due ti mandano al tappeto e ti sfilano qualche moneta prima che Ottavia li cacci via col randello dietro il bancone.",
+      "nemici": [
+        {
+          "nome": "Bram, Strozzino Grosso",
+          "livello": 1,
+          "genere": "uomo",
+          "ruolo": "Bloccante",
+          "abiti": "Coperto",
+          "hp_max": 38,
+          "libido_max": 48,
+          "atk": 9,
+          "def": 6,
+          "erotic_pwr": 10,
+          "debolezze": [
+            "Vincolo",
+            "Piacere"
+          ],
+          "resistenze": [
+            "Fisico"
+          ],
+          "oggetti_nemico": [
+            "polsiere_cuoio"
+          ],
+          "attacchi": [
+            {
+              "nome": "Gancio Sporco al Costato",
+              "tipo": "Fisico",
+              "hp": 9,
+              "lib": 4,
+              "desc": "Bram ti molla una ginocchiata secca allo stomaco per piegarti sul tavolo della taverna."
+            }
+          ],
+          "mosse_erotiche": [
+            {
+              "nome": "Pacco in Faccia",
+              "tipo": "Piacere",
+              "hp": 3,
+              "lib": 15,
+              "desc": "Ti afferra per i capelli e ti spinge il viso dritto contro il suo cavallo duro ridendo sporco davanti ai clienti."
+            }
+          ],
+          "arma": "arma_mazza_strozzino"
+        },
+        {
+          "nome": "Nira, Recupero Crediti",
+          "livello": 1,
+          "genere": "donna",
+          "ruolo": "Provocatore",
+          "abiti": "Scomposto",
+          "hp_max": 32,
+          "libido_max": 44,
+          "atk": 8,
+          "def": 5,
+          "erotic_pwr": 13,
+          "debolezze": [
+            "Fisico",
+            "Vincolo"
+          ],
+          "resistenze": [
+            "Ombra"
+          ],
+          "oggetti_nemico": [
+            "bavaglio_sfera",
+            "benda_stoffa"
+          ],
+          "attacchi": [
+            {
+              "nome": "Frustata sul Petto",
+              "tipo": "Fisico",
+              "hp": 8,
+              "lib": 7,
+              "desc": "Nira fa fischiare il cuoio corto aprendoti una striscia rovente sulla pelle scoperta."
+            }
+          ],
+          "mosse_erotiche": [
+            {
+              "nome": "Figa Bollente sulla Faccia",
+              "tipo": "Piacere",
+              "hp": 2,
+              "lib": 18,
+              "desc": "Ti salta addosso bloccandoti la testa tra le cosce e ti schiaccia la sua figa umida e bollente dritta sulla bocca: «Lecca, stronzo!»"
+            }
+          ],
+          "arma": "arma_frustino_credito"
+        }
+      ],
+      "intro_lotta": "Ti alzi dal bancone facendo scricchiolare il legno sotto gli stivali e avanzi dritto verso il tavolo in fondo alla Lanterna Spenta. Uno degli strozzini tiene una cameriera piegata sul legno per i capelli mentre l'altra le strappa il corsetto ridendo. Appena gli pianti una mano pesante sulla spalla, **Bram** si volta ringhiando e **Nira** fa schioccare il frustino corto contro il tuo fianco: «Guarda chi fa l'eroe… adesso ti spogliamo davanti a tutta la sala e ti facciamo strisciare tra i tavoli!»",
+      "nodo_vittoria": "rissa_taverna_vittoria",
+      "nodo_sconfitta": "rissa_taverna_sconfitta"
+    },
+    "magazzino_rossa": {
+      "id": "magazzino_rossa",
+      "nome": "Rossa la Tagliagole & Sgherro del Sale",
+      "descrizione": "Tra le casse di sale rubate a Ottavia ti sbarra il passo **Rossa la Tagliagole**, in corsetto di cuoio segnato dal fango, affiancata da uno sgherro armato di catene corte.",
+      "ricompense": {
+        "xp": 75,
+        "oro": 55,
+        "mossa": "schiaffo_dominio",
+        "reliquia": "rel_registro_sale"
+      },
+      "flag_vittoria": "magazzino_ripulito",
+      "trofeo": "tr_rossa",
+      "galleria": "gal_rossa",
+      "cattura": {
+        "id": "prig_rossa",
+        "nome": "Rossa, Tagliagole del Sale",
+        "archetipo": "Brigantessa",
+        "genere": "donna",
+        "forza": 15,
+        "magia": 6,
+        "obbedienza": 45,
+        "stress": 10,
+        "rango": "prigioniera",
+        "ruolo": "Forza / Ricognizione / Lavoro in Taverna",
+        "note": "Orgogliosa e nervosa, catturata tra le casse di sale di Kharven."
+      },
+      "flashback": {
+        "titolo": "Flashback II — La Lama e la Catena",
+        "testo": "Mentre Rossa cade in ginocchio sul sale sparso, un lampo freddo ti apre la mente: *ti rivedi in cima alla scalinata d'ossidiana della Cittadella, un mantello cremisi sulle spalle, mentre decine di guerrieri in ginocchio ti porgono le loro catene.* La visione svanisce, ma il tuo istinto di comando è tornato più affilato (+1 EP permanente)."
+      },
+      "esito_vittoria": "Rossa e il suo sgherro crollano tra i sacchi di sale. Recuperi i carichi di Ottavia, il Registro dei Carichi Rubati e impari **Schiaffo di Dominio**.",
+      "esito_sconfitta": "Rossa ti blocca sui sacchi di sale e ti usa con arroganza finché non ti lascia andare alleggerito di 15 monete.",
+      "nemici": [
+        {
+          "nome": "Rossa la Tagliagole",
+          "livello": 2,
+          "genere": "donna",
+          "ruolo": "Provocatore",
+          "abiti": "Coperto",
+          "hp_max": 60,
+          "libido_max": 68,
+          "atk": 12,
+          "def": 8,
+          "erotic_pwr": 15,
+          "debolezze": [
+            "Vincolo",
+            "Piacere"
+          ],
+          "resistenze": [
+            "Fisico"
+          ],
+          "oggetti_nemico": [
+            "bavaglio_sfera",
+            "plug_piccolo"
+          ],
+          "attacchi": [
+            {
+              "nome": "Lama sui Lacci",
+              "tipo": "Fisico",
+              "hp": 12,
+              "lib": 8,
+              "desc": "Rossa ti taglia di netto i lacci degli abiti graffiandoti la pelle nuda con un riso cattivo."
+            }
+          ],
+          "mosse_erotiche": [
+            {
+              "nome": "Cavalcata Forzata sul Sale",
+              "tipo": "Piacere",
+              "hp": 4,
+              "lib": 22,
+              "desc": "Ti butta sui sacchi, ti afferra l'inguine con mano ruvida e ti schiaccia le sue tette sudate e la figa bollente addosso senza lasciarti respirare."
+            }
+          ],
+          "arma": "arma_pugnale_canali"
+        },
+        {
+          "nome": "Sgherro del Sale",
+          "livello": 2,
+          "genere": "uomo",
+          "ruolo": "Bloccante",
+          "abiti": "Coperto",
+          "hp_max": 48,
+          "libido_max": 56,
+          "atk": 11,
+          "def": 8,
+          "erotic_pwr": 10,
+          "debolezze": [
+            "Sacro",
+            "Piacere"
+          ],
+          "resistenze": [
+            "Fisico"
+          ],
+          "oggetti_nemico": [
+            "manette_acciaio",
+            "polsiere_cuoio"
+          ],
+          "attacchi": [
+            {
+              "nome": "Serrata di Catena",
+              "tipo": "Vincolo",
+              "hp": 10,
+              "lib": 7,
+              "stato": {
+                "nome": "Legato",
+                "turni": 1,
+                "prob": 50
+              },
+              "desc": "Ti avvolge le braccia con la catena corta strattonandoti contro il suo petto sudato."
+            }
+          ],
+          "mosse_erotiche": [
+            {
+              "nome": "Palpata Brutale al Culo",
+              "tipo": "Piacere",
+              "hp": 4,
+              "lib": 16,
+              "desc": "Ti piega contro una cassa strusciandoti il cazzo duro contro le natiche mentre ti tiene per il collo."
+            }
+          ],
+          "arma": "arma_randello_quercia"
+        }
+      ],
+      "intro_lotta": "Spalanchi il portone cigolante del **Magazzino del Sale**. Tra le casse marchiate con il simbolo di Ottavia, **Rossa la Tagliagole** sta seduta a gambe larghe su un sacco squarciato, leccando la lama corta con un ghigno feroce mentre il suo sgherro ti chiude la porta alle spalle facendo tintinnare una catena corta: «Ottavia manda un cagnolino senza memoria a riprendersi la roba? Bene… ti sbatto sui sacchi di sale e ti tengo al guinzaglio fino a domani.»",
+      "nodo_vittoria": "mag_rossa_vittoria",
+      "nodo_sconfitta": "mag_rossa_sconfitta"
+    },
+    "bagni_coppia": {
+      "id": "bagni_coppia",
+      "nome": "Kora la Frustatrice & Dren il Bruto",
+      "descrizione": "Nel vapore bollente dei **Bagni di Cenere**, Kora fa schioccare una frusta a doppia coda mentre Dren il Bruto ti chiude la ritirata a torso nudo.",
+      "ricompense": {
+        "xp": 90,
+        "oro": 65,
+        "mossa": "morso_collo"
+      },
+      "flag_vittoria": "bagni_ripuliti",
+      "trofeo": "tr_bagni",
+      "galleria": "gal_bagni",
+      "cattura": {
+        "id": "prig_kora",
+        "nome": "Kora, Frustatrice di Cenere",
+        "archetipo": "Domatrice",
+        "genere": "donna",
+        "forza": 14,
+        "magia": 11,
+        "obbedienza": 50,
+        "stress": 12,
+        "rango": "prigioniera",
+        "ruolo": "Disciplina / Club / Addestramento",
+        "note": "Abituata a comandare nei Bagni di Cenere; piegarla accende in lei una devozione feroce."
+      },
+      "flashback": {
+        "titolo": "Flashback III — Il Tradimento dell'Eclissi",
+        "testo": "Il vapore caldo ti risveglia un ricordo limpido: *la notte dell'Eclissi di Cenere, quattro figure incappucciate — i Quattro Vicari — ti circondano mentre il tuo collare si spezza in una scarica d'ombra.* Non sei un estraneo a Kharven: sei colui che hanno cercato di cancellare (+1 EP permanente)."
+      },
+      "esito_vittoria": "Kora e Dren cedono sul bordo delle vasche termali. Ora i Bagni di Cenere sono tuoi e puoi decidere il destino di Kora e di Vael.",
+      "esito_sconfitta": "Nel vapore denso Kora e Dren ti incatenano al bordo della vasca e si divertono con te fino a svuotarti di energie.",
+      "nemici": [
+        {
+          "nome": "Kora la Frustatrice",
+          "livello": 3,
+          "genere": "donna",
+          "ruolo": "Provocatore",
+          "abiti": "Scomposto",
+          "hp_max": 72,
+          "libido_max": 78,
+          "atk": 14,
+          "def": 9,
+          "erotic_pwr": 18,
+          "debolezze": [
+            "Vincolo",
+            "Sacro"
+          ],
+          "resistenze": [
+            "Piacere"
+          ],
+          "oggetti_nemico": [
+            "collare_ferro",
+            "plug_piccolo",
+            "morsetti_capezzoli"
+          ],
+          "attacchi": [
+            {
+              "nome": "Doppia Frustata Umida",
+              "tipo": "Fisico",
+              "hp": 13,
+              "lib": 10,
+              "desc": "Due schiocchi secchi sul petto e sull'interno coscia che ti fanno bruciare la pelle nel vapore."
+            }
+          ],
+          "mosse_erotiche": [
+            {
+              "nome": "Soffocamento tra le Cosce",
+              "tipo": "Piacere",
+              "hp": 4,
+              "lib": 24,
+              "desc": "Ti inchioda la nuca contro il marmo e ti spinge la figa fradicia di vapore sulla bocca, ordinandoti di leccare mentre ti schiaffeggia le guance."
+            }
+          ],
+          "arma": "arma_frusta_serpente"
+        },
+        {
+          "nome": "Dren il Bruto",
+          "livello": 3,
+          "genere": "uomo",
+          "ruolo": "Bloccante",
+          "abiti": "Scomposto",
+          "hp_max": 68,
+          "libido_max": 70,
+          "atk": 15,
+          "def": 10,
+          "erotic_pwr": 13,
+          "debolezze": [
+            "Piacere",
+            "Sacro"
+          ],
+          "resistenze": [
+            "Fisico"
+          ],
+          "oggetti_nemico": [
+            "manette_acciaio",
+            "cavigliere_catena"
+          ],
+          "attacchi": [
+            {
+              "nome": "Presa Schiacciante",
+              "tipo": "Vincolo",
+              "hp": 13,
+              "lib": 8,
+              "stato": {
+                "nome": "Legato",
+                "turni": 1,
+                "prob": 55
+              },
+              "desc": "Ti stringe le braccia dietro la schiena bloccandoti completamente contro il suo torso nudo."
+            }
+          ],
+          "mosse_erotiche": [
+            {
+              "nome": "Spinta sul Bordo della Vasca",
+              "tipo": "Piacere",
+              "hp": 5,
+              "lib": 18,
+              "desc": "Ti schiaccia prono sul bordo di pietra bollente, allargandoti le natiche con mani pesanti e strusciandoti addosso."
+            }
+          ],
+          "arma": "arma_martello_cantiere"
+        }
+      ],
+      "intro_lotta": "Attraversi la cortina di vapore bollente dei **Bagni di Cenere**. Sul bordo della vasca principale, **Kora la Frustatrice** — pelle lucida d'acqua, corsetto slacciato e frusta a doppia coda in mano — incrocia il tuo sguardo e fischia al suo gigante a torso nudo **Dren**: «Carne fresca in cerca di guai! Dren, bloccalo sul marmo caldo che gli faccio vedere come si tratta chi ficca il naso qui dentro.»",
+      "nodo_vittoria": "bagni_vittoria",
+      "nodo_sconfitta": "bagni_sconfitta"
+    },
+    "bagni_pattuglia_3": {
+      "id": "bagni_pattuglia_3",
+      "nome": "Ronda dei Tre Mercenari (1 vs 3)",
+      "descrizione": "Tre mercenari di cenere ti intercettano nel corridoio delle vasche: un picchiatore, una cacciatrice con corde e una novizia d'ombra. Dovrai abbatterli tutti e tre!",
+      "ricompense": {
+        "xp": 120,
+        "oro": 85,
+        "mossa": "onda_eclissi"
+      },
+      "flag_vittoria": "bagni_ronda3_vinta",
+      "esito_vittoria": "Tutti e tre i mercenari giacciono stesi sul pavimento umido! Dal loro bottino apprendi l'incantesimo ad area **Onda dell'Eclissi**.",
+      "esito_sconfitta": "In tre riescono a sopraffarti nel corridoio stretto, lasciandoti stordito ma vivo.",
+      "nemici": [
+        {
+          "nome": "Galt, Picchiatore",
+          "livello": 3,
+          "genere": "uomo",
+          "hp_max": 68,
+          "libido_max": 70,
+          "atk": 15,
+          "def": 11,
+          "erotic_pwr": 10,
+          "debolezze": [
+            "Piacere",
+            "Vincolo"
+          ],
+          "resistenze": [
+            "Fisico"
+          ],
+          "attacchi": [
+            {
+              "nome": "Pugno Ferrato",
+              "tipo": "Fisico",
+              "hp": 13,
+              "lib": 4,
+              "desc": "Galt ti carica con un gancio secco."
+            }
+          ],
+          "mosse_erotiche": [
+            {
+              "nome": "Blocco al Muro",
+              "tipo": "Piacere",
+              "hp": 4,
+              "lib": 14,
+              "desc": "Ti inchioda alla parete umida."
+            }
+          ],
+          "ruolo": "Bloccante",
+          "abiti": "Coperto",
+          "oggetti_nemico": [
+            "manette_acciaio"
+          ],
+          "arma": "arma_tirapugni_ferro"
+        },
+        {
+          "nome": "Syla, Cacciatrice",
+          "livello": 3,
+          "genere": "donna",
+          "hp_max": 60,
+          "libido_max": 74,
+          "atk": 13,
+          "def": 9,
+          "erotic_pwr": 15,
+          "debolezze": [
+            "Fisico",
+            "Sacro"
+          ],
+          "resistenze": [
+            "Vincolo"
+          ],
+          "attacchi": [
+            {
+              "nome": "Laccio Rapido",
+              "tipo": "Vincolo",
+              "hp": 9,
+              "lib": 9,
+              "stato": {
+                "nome": "Legato",
+                "turni": 1,
+                "prob": 55
+              },
+              "desc": "Syla lancia un cappio sottile attorno ai tuoi polsi."
+            }
+          ],
+          "mosse_erotiche": [
+            {
+              "nome": "Carezza Velata",
+              "tipo": "Piacere",
+              "hp": 3,
+              "lib": 18,
+              "desc": "Ti sfiora il collo ridendo bassa."
+            }
+          ],
+          "ruolo": "Provocatore",
+          "abiti": "Coperto",
+          "oggetti_nemico": [
+            "benda_stoffa",
+            "plug_piccolo"
+          ],
+          "arma": "arma_lama_uncinata"
+        },
+        {
+          "nome": "Novizia d'Ombra",
+          "livello": 3,
+          "genere": "donna",
+          "hp_max": 54,
+          "libido_max": 72,
+          "atk": 12,
+          "def": 8,
+          "erotic_pwr": 17,
+          "debolezze": [
+            "Fisico",
+            "Sacro"
+          ],
+          "resistenze": [
+            "Ombra"
+          ],
+          "attacchi": [
+            {
+              "nome": "Dardo d'Ombra",
+              "tipo": "Ombra",
+              "hp": 11,
+              "lib": 10,
+              "desc": "Un lampo scuro ti brucia la pelle sotto gli abiti."
+            }
+          ],
+          "mosse_erotiche": [
+            {
+              "nome": "Sussurro Caldo",
+              "tipo": "Piacere",
+              "hp": 2,
+              "lib": 20,
+              "desc": "Un canto basso che ti fa bollire il sangue."
+            }
+          ],
+          "ruolo": "Arcanista",
+          "abiti": "Scomposto",
+          "oggetti_nemico": [
+            "bavaglio_sfera",
+            "ovetto_vibrante"
+          ],
+          "arma": "arma_canna_bambu"
+        }
+      ],
+      "intro_lotta": "Nel corridoio stretto dietro le vasche sbucano **tre mercenari di cenere** armati fino ai denti: Galt il picchiatore, Syla con le corde da caccia e una Novizia d'Ombra dagli occhi accesi. Ti chiudono ogni via d'uscita ridendo: «Tre contro uno… vediamo quanto reggi prima di finire al nostro guinzaglio!»",
+      "nodo_vittoria": "bagni_ronda3_vittoria",
+      "nodo_sconfitta": "bagni_ronda3_sconfitta"
+    },
+    "ponte_chiuse": {
+      "id": "ponte_chiuse",
+      "nome": "Caporale Vance & Leda l'Inquisitrice",
+      "descrizione": "Sul **Ponte delle Chiuse** due guardie corrotte riscuotono dazi in oro o carne: Vance brandisce il manganello ferrato mentre Leda fa tintinnare le manette d'acciaio.",
+      "ricompense": {
+        "xp": 100,
+        "oro": 75,
+        "mossa": "frustata_canale"
+      },
+      "flag_vittoria": "ponte_liberato",
+      "trofeo": "tr_ponte",
+      "galleria": "gal_ponte",
+      "cattura": {
+        "id": "prig_leda",
+        "nome": "Leda, Inquisitrice del Ponte",
+        "archetipo": "Guardia",
+        "genere": "donna",
+        "forza": 17,
+        "magia": 10,
+        "obbedienza": 48,
+        "stress": 10,
+        "rango": "prigioniera",
+        "ruolo": "Guardia Covo / Disciplina / Scorta",
+        "note": "Severa in uniforme, ma cede rapidamente quando i ruoli si ribaltano."
+      },
+      "esito_vittoria": "Vance e Leda crollano ammanettati alla sbarra del ponte. Il passaggio tra i canali è libero e apprendi **Frustata Incrociata**!",
+      "esito_sconfitta": "Vance ti ammanetta alla sbarra mentre Leda esegue una «perquisizione approfondita» davanti ai passanti, prendendoti 20 monete.",
+      "nemici": [
+        {
+          "nome": "Caporale Vance",
+          "livello": 3,
+          "genere": "uomo",
+          "hp_max": 86,
+          "libido_max": 80,
+          "atk": 18,
+          "def": 13,
+          "erotic_pwr": 12,
+          "debolezze": [
+            "Piacere",
+            "Vincolo"
+          ],
+          "resistenze": [
+            "Fisico"
+          ],
+          "attacchi": [
+            {
+              "nome": "Manganello Ferrato",
+              "tipo": "Fisico",
+              "hp": 15,
+              "lib": 5,
+              "desc": "Vance mena un colpo pesante dritto alle costole."
+            }
+          ],
+          "mosse_erotiche": [
+            {
+              "nome": "Manette da Ronda",
+              "tipo": "Vincolo",
+              "hp": 7,
+              "lib": 14,
+              "stato": {
+                "nome": "Legato",
+                "turni": 1,
+                "prob": 60
+              },
+              "desc": "Prova a chiuderti i ferri dietro la schiena."
+            }
+          ],
+          "ruolo": "Bloccante",
+          "abiti": "Coperto",
+          "oggetti_nemico": [
+            "manette_acciaio",
+            "collare_ferro"
+          ],
+          "arma": "arma_spada_mercenario"
+        },
+        {
+          "nome": "Leda l'Inquisitrice",
+          "livello": 3,
+          "genere": "donna",
+          "hp_max": 74,
+          "libido_max": 88,
+          "atk": 15,
+          "def": 11,
+          "erotic_pwr": 18,
+          "debolezze": [
+            "Vincolo",
+            "Piacere"
+          ],
+          "resistenze": [
+            "Sacro"
+          ],
+          "attacchi": [
+            {
+              "nome": "frustata Disciplinare",
+              "tipo": "Fisico",
+              "hp": 12,
+              "lib": 10,
+              "desc": "Leda colpisce con precisione fredda."
+            }
+          ],
+          "mosse_erotiche": [
+            {
+              "nome": "Perquisizione Sporca",
+              "tipo": "Piacere",
+              "hp": 4,
+              "lib": 24,
+              "desc": "Le sue mani scivolano sotto i tuoi abiti con calma provocante."
+            }
+          ],
+          "ruolo": "Provocatore",
+          "abiti": "Coperto",
+          "oggetti_nemico": [
+            "bavaglio_sfera",
+            "gabbia_castita",
+            "plug_piccolo"
+          ],
+          "arma": "arma_scudiscio_mistress"
+        }
+      ],
+      "intro_lotta": "Avanzi a passo fermo fino alla sbarra ferrata del **Ponte delle Chiuse**. **Caporale Vance** sputa nel canale impugnando il manganello, mentre **Leda l'Inquisitrice** fa scattare due manette d'acciaio con un sorriso gelido: «Non vuoi pagare il dazio? Perfetto: ti spogliamo sul ponte davanti ai mercanti e vediamo se ti piace la nostra perquisizione.»",
+      "nodo_vittoria": "ponte_vittoria",
+      "nodo_sconfitta": "ponte_sconfitta"
+    },
+    "boss_marrok": {
+      "id": "boss_marrok",
+      "nome": "BOSS — Marrok, Capo dei Mastini & Guardia Scelta",
+      "descrizione": "Sulla **Darsena dei Mastini**, illuminata da bracieri cremisi, **Marrok** indossa al collo il **Primo Sigillo d'Ossidiana**. Al suo fianco una Guardia Scelta armata di catene pesanti. «Ottavia ti ha rimesso in piedi? Peccato: stanotte torni nel canale.»",
+      "ricompense": {
+        "xp": 180,
+        "oro": 160,
+        "mossa": "spinta_sottomissione",
+        "reliquia": "rel_sigillo_bassifondi"
+      },
+      "flag_vittoria": "capitolo_1_completato",
+      "trofeo": "tr_marrok",
+      "galleria": "gal_marrok",
+      "flashback": {
+        "titolo": "Flashback IV — Il Trono d'Ossidiana",
+        "testo": "Appena strappi il **Sigillo dei Bassifondi** dal collo di Marrok, la nebbia nella tua testa si squarcia: *vedi la Guglia di Kharven e il Trono d'Ossidiana vuoto. Eri tu il legittimo Signore prima che i Quattro Vicari ti tradissero nella notte dell'Eclissi.* Con un Sigillo in pugno, la salita verso la **Corte di Velluto (Capitolo 2)** è aperta — ma prima sei libero di goderti Kharven, il tuo Covo e le tue sottomesse (+2 EP permanenti)."
+      },
+      "esito_vittoria": "Marrok crolla sulle assi della Darsena! Il **Sigillo dei Bassifondi** è tuo, il Capitolo 1 è completato e tutta Kharven resta aperta per esplorare, allenarti e preparare la salita alla Corte di Velluto.",
+      "esito_sconfitta": "Marrok ti sbatte sulle assi della Darsena ridendo: Sera ti strappa via in un lampo d'ombra prima del colpo finale, riportandoti vivo alla taverna.",
+      "nemici": [
+        {
+          "nome": "Marrok, Capo dei Mastini",
+          "livello": 4,
+          "genere": "uomo",
+          "hp_max": 130,
+          "libido_max": 115,
+          "atk": 21,
+          "def": 14,
+          "erotic_pwr": 17,
+          "debolezze": [
+            "Sacro",
+            "Vincolo"
+          ],
+          "resistenze": [
+            "Fisico"
+          ],
+          "attacchi": [
+            {
+              "nome": "Spazzata d'Ancora",
+              "tipo": "Fisico",
+              "hp": 18,
+              "lib": 7,
+              "desc": "Marrok fa roteare una catena pesante da molo che spacca le assi."
+            }
+          ],
+          "mosse_erotiche": [
+            {
+              "nome": "Dominio del Capo",
+              "tipo": "Piacere",
+              "hp": 7,
+              "lib": 24,
+              "desc": "Ti blocca la gola contro la trave imponendoti la sua forza."
+            }
+          ],
+          "ruolo": "Boss",
+          "abiti": "Coperto",
+          "oggetti_nemico": [
+            "collare_ferro",
+            "manette_acciaio",
+            "cintura_castita"
+          ],
+          "arma": "arma_martello_incudine"
+        },
+        {
+          "nome": "Guardia Scelta dei Canali",
+          "livello": 3,
+          "genere": "donna",
+          "hp_max": 80,
+          "libido_max": 88,
+          "atk": 16,
+          "def": 11,
+          "erotic_pwr": 16,
+          "debolezze": [
+            "Piacere",
+            "Fisico"
+          ],
+          "resistenze": [
+            "Ombra"
+          ],
+          "attacchi": [
+            {
+              "nome": "Catena di Blocco",
+              "tipo": "Vincolo",
+              "hp": 11,
+              "lib": 10,
+              "stato": {
+                "nome": "Legato",
+                "turni": 1,
+                "prob": 65
+              },
+              "desc": "Ti avvolge le braccia con maglie d'acciaio brunito."
+            }
+          ],
+          "mosse_erotiche": [
+            {
+              "nome": "Provocazione della Guardia",
+              "tipo": "Piacere",
+              "hp": 4,
+              "lib": 20,
+              "desc": "Ti graffia il petto con un sorriso feroce."
+            }
+          ],
+          "ruolo": "Bloccante",
+          "abiti": "Coperto",
+          "oggetti_nemico": [
+            "bavaglio_sfera",
+            "plug_xl",
+            "benda_stoffa"
+          ],
+          "arma": "arma_spadone_guardia"
+        }
+      ],
+      "intro_lotta": "Le torce della **Darsena dei Mastini** tingono di rosso sangue l'acqua nera. In fondo al molo **Marrok, Capo dei Mastini**, poggia l'ancora a catena sulle assi facendole tremare; sul suo petto brilla il **Primo Sigillo d'Ossidiana**. Al suo fianco la sua **Guardia Scelta** fa tintinnare manette e bavaglio: «Così sei tu il fantasma tornato dall'oblio? Stanotte ti spezzo di nuovo e ti butto nel canale!»",
+      "nodo_vittoria": "boss_marrok_vittoria",
+      "nodo_sconfitta": "boss_marrok_sconfitta"
+    }
+  },
+  "hubs": {
+    "stanza_ottavia": {
+      "id": "stanza_ottavia",
+      "nome": "Stanza 3 — Sopra la Taverna",
+      "zona": "La Lanterna Spenta",
+      "sottotitolo": "Risveglio nei Bassifondi di Kharven",
+      "bg": "assets/intro_bg.jpg",
+      "descrizione": "Ti trovi nella piccola stanza di legno scuro sopra la taverna di Ottavia. Piove sui vetri stretti; dal piano di sotto salgono risate basse e tintinnio di boccali. Non ricordi nulla del tuo passato, ma sul collo pesa un **Mezzo Collare d'Acciaio Spezzato**. Esplora la camera con calma: nessuno ti obbliga a scendere subito.",
+      "punti": [
+        {
+          "id": "st3_letto",
+          "titolo": "Letto & Comodino",
+          "sottotitolo": "Biglietto firmato Ottavia, brocca d'acqua e bende",
+          "tipo": "esamina",
+          "una_volta": true,
+          "esito": "Sul comodino trovi un biglietto vergato in fretta: *«Ti ho raccolto mezzo morto vicino alle chiuse tre notti fa. Le bende sono pulite, l'acqua è fresca. Nella Stanza 3 puoi dormire gratis quando vuoi per recuperare tutte le forze. Quando ti reggi in piedi scendi al bancone. — Ottavia.»* Bevi a fondo recuperando lucidità (+10 HP, Reliquia sbloccata).",
+          "effetti": {
+            "hp": 10,
+            "reliquia": "rel_lettera_ottavia",
+            "flag": "letto_biglietto_ottavia"
+          }
+        },
+        {
+          "id": "st3_dormi",
+          "titolo": "Dormi sul Letto (Gratis · 7 Ore · Full ENE/HP/MP)",
+          "sottotitolo": "Recupera 100% Sonno/Energie, HP e MP nella Stanza 3",
+          "tipo": "esamina",
+          "azione": "dormi_stanza3"
+        },
+        {
+          "id": "st3_baule",
+          "titolo": "Baule dei Vestiti & Oggetti",
+          "sottotitolo": "Abiti logori, Polsiere, Benda e un gioco nascosto nel doppiofondo",
+          "tipo": "esamina",
+          "azione": "apri_baule_iniziale"
+        },
+        {
+          "id": "st3_specchio",
+          "titolo": "Specchio Incrinato",
+          "sottotitolo": "Osserva come appari davvero e affronta i primi ricordi",
+          "tipo": "esamina",
+          "azione": "esamina_specchio"
+        },
+        {
+          "id": "st3_finestra",
+          "titolo": "Finestra sui Canali di Kharven",
+          "sottotitolo": "Guarda la metropoli gotica e la Guglia del Trono d'Ossidiana",
+          "tipo": "esamina",
+          "una_volta": true,
+          "esito": "Oltre la pioggia si innalza **Kharven**: una selva di ponti, canali neri e, altissima tra le nubi, la **Cattedrale Spaccata** dove riposa il vuoto Trono d'Ossidiana. Quattro grandi insegne bruciano nei quartieri: i Mastini qui sotto, la Corte di Velluto, la Forgia delle Catene e il Coro dell'Eclissi.",
+          "effetti": {
+            "xp": 15,
+            "flag": "vista_kharven"
+          }
+        },
+        {
+          "id": "st3_reliquia",
+          "titolo": "Il Marchio Spezzato (Risveglia Sera, il demone del Marchio)",
+          "sottotitolo": "Ali scure e scintille cremisi pulsano dentro il ferro al tuo collo",
+          "tipo": "png",
+          "azione": "risveglia_sera"
+        },
+        {
+          "id": "st3_origlia",
+          "titolo": "Origlia alla Porta",
+          "sottotitolo": "Ascolta cosa succede di sotto prima di scendere",
+          "tipo": "esamina",
+          "una_volta": true,
+          "esito": "Appoggi l'orecchio al legno umido. Senti la voce roca di Ottavia litigare con due uomini: *«I Mastini del Canale mi hanno bloccato di nuovo i carri al Magazzino del Sale! Se non trovo qualcuno col fegato di ripulire quella pista, chiudo prima dell'inverno.»* Ora sai esattamente cosa le serve.",
+          "effetti": {
+            "xp": 10,
+            "flag": "origliato_ottavia"
+          }
+        },
+        {
+          "id": "st3_scendi",
+          "titolo": "Apri la Porta e Scendi in Taverna",
+          "sottotitolo": "Incontra Ottavia nella sala della Lanterna Spenta",
+          "tipo": "uscita",
+          "azione": "scendi_da_ottavia"
+        }
+      ]
+    },
+    "taverna_ottavia": {
+      "id": "taverna_ottavia",
+      "nome": "Taverna «La Lanterna Spenta»",
+      "zona": "Bassifondi di Kharven",
+      "sottotitolo": "Il regno di Ottavia — Lavori, birra e missioni",
+      "bg": "assets/intro_bg.jpg",
+      "descrizione": "Il camino crepita scaldando la sala bassa di pietra e legno scuro. Dietro il bancone **Ottavia** asciuga boccali tenendo d'occhio i mercenari ai tavoli. Qui puoi lavorare per saldare il tuo debito, difendere la sala dagli strozzini o uscire verso la Piazza dei Canali.",
+      "punti": [
+        {
+          "id": "tav_parla_ottavia",
+          "titolo": "Parla con Ottavia",
+          "sottotitolo": "Stato del debito, missioni e voci sui Quattro Vicari",
+          "tipo": "png",
+          "azione": "dialogo_ottavia"
+        },
+        {
+          "id": "tav_lavoro",
+          "titolo": "Turno in Sala & Cantina",
+          "sottotitolo": "Lavora per Ottavia (+20 Oro, +15 XP · Se sei nudo: scene & mance extra!)",
+          "tipo": "missione",
+          "azione": "lavoro_taverna"
+        },
+        {
+          "id": "tav_incarichi",
+          "titolo": "📜 Incarichi Giornalieri (3 Contratti/Giorno · Oro & EXP)",
+          "sottotitolo": "Contratti ripetibili scalati sul tuo livello con preludio narrativo e bonus 3/3!",
+          "tipo": "missione",
+          "azione": "apri_incarichi"
+        },
+        {
+          "id": "tav_commissioni",
+          "titolo": "👑🔥 Sessioni su Commissione Dom / Sub (Oro & Maestrie)",
+          "sottotitolo": "Clienti privati in cerca di una sessione Dom o di un servizio Sub (+Set Bonus & +XP Maestrie)",
+          "tipo": "evento",
+          "azione": "apri_commissioni"
+        },
+        {
+          "id": "tav_ottavia_privato",
+          "titolo": "Retrobottega Privato con Ottavia (Relazione Dom/Sub)",
+          "sottotitolo": "Avvicinati alla locandiera dopo averle dimostrato quanto vali",
+          "tipo": "png",
+          "condizioni": {
+            "richiede_flag": "rissa_taverna_vinta"
+          },
+          "azione": "ottavia_privato"
+        },
+        {
+          "id": "tav_relazione_ottavia",
+          "titolo": "💋 Oltre il Bancone con Ottavia (Relazione a 3 Gradi)",
+          "sottotitolo": "Scene intime progressive a 3 fasi con Ottavia/Ottavio (+sconti & +3 EP permanenti)",
+          "tipo": "evento",
+          "azione": "relazione_ottavia"
+        },
+        {
+          "id": "tav_caffe",
+          "titolo": "Caffè Nero Speziato di Ottavia (12 Oro · +35 ENE · Max 3/giorno)",
+          "sottotitolo": "Tonico d'emergenza: +25% Energie/Sonno per tirare avanti quando sei stanco",
+          "tipo": "esamina",
+          "azione": "caffe_ottavia"
+        },
+        {
+          "id": "tav_rissa",
+          "titolo": "Caccia i Due Strozzini dai Tavoli (1 vs 2)",
+          "sottotitolo": "Due sgherri dei Mastini stanno molestando le cameriere!",
+          "tipo": "scontro",
+          "condizioni": {
+            "vieta_flag": "rissa_taverna_vinta"
+          },
+          "scontro_id": "rissa_taverna"
+        },
+        {
+          "id": "tav_torna_stanza",
+          "titolo": "Sali nella Stanza 3 (Riposo Gratis)",
+          "sottotitolo": "Torna in camera per riposare (sparisce appena sblocchi il tuo Covo!)",
+          "tipo": "uscita",
+          "esito": "Risali le scale di legno verso la tua camera sopra la taverna, riprendendo fiato.",
+          "effetti": {
+            "riposo": true
+          },
+          "vai_a": "stanza_ottavia",
+          "condizioni": {
+            "vieta_flag": "covo_sbloccato"
+          }
+        },
+        {
+          "id": "tav_sotterraneo",
+          "titolo": "Vai al tuo Covo Attivo",
+          "sottotitolo": "Base unica, Sala Addestramento BDSM, Forniture, Baule & Riposo Gratis",
+          "tipo": "uscita",
+          "condizioni": {
+            "richiede_flag_any": [
+              "magazzino_ripulito",
+              "bagni_ripuliti",
+              "covo_sbloccato"
+            ]
+          },
+          "vai_a": "covo_sotterraneo"
+        },
+        {
+          "id": "tav_esci_piazza",
+          "titolo": "Esci nella Piazza dei Canali",
+          "sottotitolo": "Hub libero dei Bassifondi: Botteghe, Mercato e Piste",
+          "tipo": "uscita",
+          "vai_a": "piazza_canali"
+        }
+      ],
+      "descrizione_giorno": "La luce chiara del giorno entra dalle finestre alte della **Lanterna Spenta**, illuminando i tavoli di quercia puliti e il fumo leggero del camino. Di giorno la sala è frequentata da scaricatori, mercanti di passaggio e corrieri; dietro il bancone **Ottavia** prepara il caffè nero speziato e tiene d'occhio i conti del quartiere.",
+      "descrizione_notte": "Di notte la **Lanterna Spenta** è una fornace bassa di birra scura, sudore e risate rauche. Le fiamme del camino tingono di rosso i volti di mercenari, cacciatori di taglie e nobili in incognito mentre **Ottavia** governa il bancone con mano di ferro — e le mance notturne per chi serve in sala sono molto più pesanti e sporche."
+    },
+    "piazza_canali": {
+      "id": "piazza_canali",
+      "nome": "Piazza dei Canali",
+      "zona": "Bassifondi di Kharven",
+      "sottotitolo": "Hub centrale — Negozi, Bacheca e le Tre Piste",
+      "bg": "assets/intro_bg.jpg",
+      "descrizione": "Ponti di pietra nera attraversano i canali nebbiosi tra lanterne cremisi e botteghe di cuoio. Kharven è viva e spudorata: mercanti guidano **ponygirl e ponyboy in finimenti** che trainano carri di merci lungo il molo, padroni portano **prigionieri al guinzaglio** tra le bancarelle e **pet umani in ginocchio** aspettano fuori dalle porte con il campanello al collo. Da qui raggiungi liberamente la Bottega, il Mercato Clandestino, l'**Ambulatorio della Cerusica**, la Taverna e le Tre Piste.",
+      "punti": [
+        {
+          "id": "pz_bottega",
+          "titolo": "Bottega del Cuoio & Abiti (Aperta di Giorno)",
+          "sottotitolo": "200+ abiti normali & BDSM, corde da cattura, lubrificanti, tende e vincoli",
+          "tipo": "negozio",
+          "condizioni": {
+            "solo_giorno": true
+          },
+          "azione": "shop_bottega"
+        },
+        {
+          "id": "pz_fiera_giorno",
+          "titolo": "Fiera dei Mercanti & Sarto dei Canali (Solo Giorno)",
+          "sottotitolo": "Offerte giornaliere a sconto -30%, commissioni diurne e voci del quartiere",
+          "tipo": "negozio",
+          "condizioni": {
+            "solo_giorno": true
+          },
+          "azione": "apri_fiera_giorno"
+        },
+        {
+          "id": "pz_corsa_pony",
+          "titolo": "Gara Diurna dei Pony sul Canale (Solo Giorno)",
+          "sottotitolo": "Scommetti o iscrivi una tua Sub in finimenti Ponyplay per oro e Timore!",
+          "tipo": "missione",
+          "condizioni": {
+            "solo_giorno": true
+          },
+          "azione": "apri_corsa_pony"
+        },
+        {
+          "id": "pz_clandestino",
+          "titolo": "Mercato Clandestino (Solo Notte)",
+          "sottotitolo": "Lattice, Set Bunny/Mistress/Suora, Fallo XL, Strap-on Doppio e Padiglione",
+          "tipo": "negozio",
+          "condizioni": {
+            "solo_notte": true
+          },
+          "azione": "shop_clandestino"
+        },
+        {
+          "id": "pz_fabbro",
+          "titolo": "🔨 Fabbro & Serraturiere Clandestino (Solo Notte)",
+          "sottotitolo": "Taglia lucchetti/gabbie altrui (con rischio!) o compra lucchetti a tempo e catene",
+          "tipo": "negozio",
+          "azione": "apri_fabbro"
+        },
+        {
+          "id": "pz_mercato_schiavi",
+          "titolo": "Mercato Notturno degli Schiavi (Solo Notte)",
+          "sottotitolo": "Compra schiavi addestrati, riscatta compagne catturate o vendi prigioniere",
+          "tipo": "negozio",
+          "condizioni": {
+            "solo_notte": true
+          },
+          "azione": "apri_mercato_schiavi"
+        },
+        {
+          "id": "pz_fossa_lotte",
+          "titolo": "⚔ La Fossa delle Lotte Clandestine (Solo Notte)",
+          "sottotitolo": "5 Campioni Unici (2 catturabili!), Lotta Svestita, Handicap ×3 & Ring Sub!",
+          "tipo": "scontro",
+          "condizioni": {
+            "solo_notte": true
+          },
+          "azione": "apri_fossa_lotte"
+        },
+        {
+          "id": "pz_bisca",
+          "titolo": "🎲 La Bisca del Pegno Corporale (Solo Notte)",
+          "sottotitolo": "Dadi truccati: punta Oro, un vestito, una Sub al guinzaglio o il tuo corpo!",
+          "tipo": "png",
+          "condizioni": {
+            "solo_notte": true
+          },
+          "azione": "apri_bisca"
+        },
+        {
+          "id": "pz_club_vizio",
+          "titolo": "🔥 Il Palco del Vizio — Club Sotterraneo (Solo Notte)",
+          "sottotitolo": "Usa performer sul palco o esibisciti col tuo Set BDSM per mance pesanti!",
+          "tipo": "png",
+          "condizioni": {
+            "solo_notte": true
+          },
+          "azione": "apri_club_vizio"
+        },
+        {
+          "id": "pz_commissioni",
+          "titolo": "👑🔥 Sessioni & Spettacoli su Commissione (Dom / Sub)",
+          "sottotitolo": "Clienti del Club e della Piazza pagano Oro pesante + XP Maestrie Dom/Sub",
+          "tipo": "evento",
+          "azione": "apri_commissioni"
+        },
+        {
+          "id": "pz_caccia_notte",
+          "titolo": "🌙 Ronda & Caccia Notturna nei Vicoli (Solo Notte)",
+          "sottotitolo": "Cerca prede, nobili ubriachi, pet fuggiti o un incontro sui tetti con Sera",
+          "tipo": "missione",
+          "condizioni": {
+            "solo_notte": true
+          },
+          "azione": "apri_caccia_notte"
+        },
+        {
+          "id": "pz_ambulatorio",
+          "titolo": "Ambulatorio della Cerusica (6 Reparti · 50 Procedure)",
+          "sottotitolo": "Dottoressa Vespera · Potenziamenti permanenti su Sub & PG, catalogo clinico",
+          "tipo": "uscita",
+          "vai_a": "ambulatorio_cerusica"
+        },
+        {
+          "id": "pz_bacheca",
+          "titolo": "Bacheca delle Taglie (5 Spedizioni Uniche Lv.1–5)",
+          "sottotitolo": "5 ministorie complete con mini-dungeon e ritorno a piedi (spariscono una volta fatte)",
+          "tipo": "missione",
+          "azione": "apri_bacheca"
+        },
+        {
+          "id": "pz_incarichi",
+          "titolo": "📜 Incarichi Giornalieri dei Canali (3/Giorno · Oro & EXP)",
+          "sottotitolo": "3 contratti nuovi ogni giorno scalati sul tuo livello — farm continuo di Oro ed EXP!",
+          "tipo": "missione",
+          "azione": "apri_incarichi"
+        },
+        {
+          "id": "pz_mondo_vivo",
+          "titolo": "Passeggia tra i Passanti, Pet & Pony in Piazza",
+          "sottotitolo": "Storie vive dei Bassifondi legate al tuo Set, Timore e scorta attiva",
+          "tipo": "esamina",
+          "azione": "mondo_vivo_piazza"
+        },
+        {
+          "id": "pz_cambia_ora",
+          "titolo": "Attendi il Cambio di Luce (+3 Ore)",
+          "sottotitolo": "Fai scorrere il tempo tra Giorno (Bottega/Fiera/Pony) e Notte (Fossa/Bisca/Club/Mercati)",
+          "tipo": "esamina",
+          "azione": "cambia_ora"
+        },
+        {
+          "id": "pz_magazzino",
+          "titolo": "Spedizione — I Vicoli e il Magazzino del Sale",
+          "sottotitolo": "I carichi rubati a Ottavia · 3 Tratti andata/ritorno · Rossa la Tagliagole",
+          "tipo": "missione",
+          "azione": "avvia_rotta_magazzino"
+        },
+        {
+          "id": "pz_bagni",
+          "titolo": "Spedizione — I Condotti e i Bagni di Cenere",
+          "sottotitolo": "Le terme dei debitori · 3 Tratti andata/ritorno · Kora, Dren & Vael",
+          "tipo": "missione",
+          "azione": "avvia_rotta_bagni"
+        },
+        {
+          "id": "pz_ponte",
+          "titolo": "Spedizione — La Banchina e il Ponte delle Chiuse",
+          "sottotitolo": "Dogana corrotta di Vance & Leda · 3 Tratti · Perquisizione & Corpo di Guardia",
+          "tipo": "missione",
+          "azione": "avvia_rotta_ponte"
+        },
+        {
+          "id": "pz_darsena",
+          "titolo": "Spedizione BOSS — I Moli Bruciati e la Darsena di Marrok",
+          "sottotitolo": "3 Tratti fino al Capo dei Mastini · Conquista il Primo Sigillo d'Ossidiana!",
+          "tipo": "scontro",
+          "condizioni": {
+            "richiede_flag": "magazzino_ripulito"
+          },
+          "azione": "avvia_rotta_darsena"
+        },
+        {
+          "id": "pz_venditore_2",
+          "titolo": "🏠 Mastro Bardo — Acquista Proprietà #2 (Magazzino Darsena)",
+          "sottotitolo": "5 Sub, Stalla Hucow & Cavallina, Sala Specchi · Permuta 100%!",
+          "tipo": "png",
+          "azione": "buy_prop_magazzino_darsena"
+        },
+        {
+          "id": "pz_venditore_3",
+          "titolo": "🏛 Notaio Ferri — Acquista Proprietà #3 (Casa di Pietra)",
+          "sottotitolo": "8 Sub, Clinica Privata, Bagno Turco, Laboratorio Alchemico · Permuta 100%!",
+          "tipo": "png",
+          "azione": "buy_prop_casa_pietra"
+        },
+        {
+          "id": "pz_venditore_5",
+          "titolo": "👑 Emissario della Corte — Acquista Proprietà #5 (Tenuta d'Ossidiana)",
+          "sottotitolo": "20 Sub, TUTTE le stanze + Giardino & Cortile d'Esposizione · Permuta 100%!",
+          "tipo": "png",
+          "azione": "buy_prop_tenuta_ossidiana"
+        },
+        {
+          "id": "pz_asta",
+          "titolo": "🔨 Asta Clandestina dei Bassifondi (Ogni 4 Giorni)",
+          "sottotitolo": "Compra Reliquie Esclusive & Schiavi Rari, oppure metti all'Asta una tua Sub con rilanci!",
+          "tipo": "negozio",
+          "azione": "apri_asta"
+        },
+        {
+          "id": "pz_sissy_walk",
+          "titolo": "🎀 Sissy Walk — Passeggiata Esposta col Telecomando",
+          "sottotitolo": "Attraversa la Piazza in tacchi/pizzo/gabbietta tra sguardi e vibrazioni (+Oro, +Fem, +XP Sub)",
+          "tipo": "evento",
+          "azione": "apri_sissy_walk"
+        },
+        {
+          "id": "pz_dungeons",
+          "titolo": "🗝 Dungeon dei Bassifondi (4 Spedizioni Uniche One-Shot · Lv.1–50)",
+          "sottotitolo": "Stanze a bivi, trappole BDSM, celle, Reliquie Esclusive e Boss (+PA)! Scompaiono se ripuliti",
+          "tipo": "scontro",
+          "azione": "apri_dungeons"
+        },
+        {
+          "id": "pz_taverna",
+          "titolo": "Rientra alla Lanterna Spenta",
+          "sottotitolo": "Torna da Ottavia o al tuo Covo",
+          "tipo": "uscita",
+          "vai_a": "taverna_ottavia"
+        }
+      ],
+      "descrizione_giorno": "La luce grigia del giorno filtra tra i tetti spioventi illuminando i canali nebbiosi di **Kharven**. Di giorno i Bassifondi appartengono ai commerci aperti: la **Bottega del Cuoio & Abiti** ha le vetrine spalancate, le bancarelle della **Fiera dei Mercanti** espongono sete e abiti scontati, e lungo il molo largo i padroni fanno gareggiare **ponygirl e ponyboy in finimenti** tra le scommesse della folla.\n\nQuando calerà la sera (`18:00`), le botteghe oneste chiuderanno le serrande lasciando spazio al vero volto notturno del quartiere: Mercato Clandestino, Mercato degli Schiavi, Fossa delle Lotte, Bisca e Palco del Vizio.",
+      "descrizione_notte": "Le lanterne cremisi si riflettono sull'acqua nera dei canali mentre la nebbia sale dai ponti di pietra. Di notte le botteghe oneste hanno chiuso le serrande e la **Piazza dei Canali** rivela la sua anima più spudorata: tra le arcate umide si accendono il **Mercato Clandestino** e il **Mercato Notturno degli Schiavi**, dai sotterranei del porto sale il boato della **Fossa delle Lotte Clandestine**, dietro le tende rosse vibrano la **Bisca del Pegno Corporale** e il **Palco del Vizio**, mentre nei vicoli bui si apre la caccia."
+    },
+    "magazzino_sale": {
+      "id": "magazzino_sale",
+      "nome": "Il Magazzino del Sale",
+      "zona": "Pista 1 — Bassifondi",
+      "sottotitolo": "Deposito bloccato dai Mastini del Canale",
+      "bg": "assets/relics_table.jpg",
+      "descrizione": "Un lungo capannone di pietra lungo il canale, pieno di casse marchiate con il simbolo di Ottavia. **Rossa la Tagliagole** e il suo sgherro bivaccano tra i sacchi di sale pronti ad attaccare chiunque si avvicini.",
+      "descrizione_ritorno": "Il Magazzino del Sale è silenzioso dopo la tua vittoria su Rossa. I carri di Ottavia sono tornati a passare regolarmente e tra le assi resta ancora qualche cassa da frugare.",
+      "punti": [
+        {
+          "id": "mag_sfida",
+          "titolo": "Affronta Rossa la Tagliagole & Sgherro (1 vs 2)",
+          "sottotitolo": "Libera i carichi di Ottavia · Catturabile + Flashback II",
+          "tipo": "scontro",
+          "condizioni": {
+            "vieta_flag": "magazzino_ripulito"
+          },
+          "scontro_id": "magazzino_rossa"
+        },
+        {
+          "id": "mag_ritorno_scena",
+          "titolo": "Scena Alternativa — Controlla il Molo Liberato",
+          "sottotitolo": "Disponibile dopo aver battuto Rossa",
+          "tipo": "esamina",
+          "una_volta": true,
+          "condizioni": {
+            "richiede_flag": "magazzino_ripulito"
+          },
+          "esito": "Il vecchio capannone lungo il canale ora profuma di sale asciutto e legno lavorato invece che di sangue e paura. Due facchini di Ottavia stanno caricando in pace le ultime botti sulle chiatte e appena ti riconoscono si tolgono subito il berretto con un sorriso sollevato.\n\n«Senza i Mastini tra i piedi finalmente portiamo a casa la paga intera!» ti dice il più anziano porgendoti una borsa di tela cerata. «L'abbiamo trovata murata dietro una trave dove dormiva Rossa: **35 monete d'oro** e una **Fiala di Sangue Dolce** intatta. Sono roba tua, se li sei guadagnati tutti.»",
+          "effetti": {
+            "oro": 35,
+            "item": "pozione_cura",
+            "flag": "mag_bonus_ritorno"
+          }
+        },
+        {
+          "id": "mag_torna",
+          "titolo": "Torna alla Piazza dei Canali",
+          "sottotitolo": "Puoi sempre tornare qui quando vuoi",
+          "tipo": "uscita",
+          "vai_a": "piazza_canali"
+        }
+      ]
+    },
+    "bagni_cenere": {
+      "id": "bagni_cenere",
+      "nome": "I Bagni di Cenere",
+      "zona": "Pista 2 — Bassifondi",
+      "sottotitolo": "Terme sulfuree controllate da mercenari e strozzini",
+      "bg": "assets/relics_table.jpg",
+      "descrizione": "Nuvole di vapore caldo salgono dalle vasche di pietra nera. Qui **Kora la Frustatrice** e **Dren il Bruto** tengono prigionieri i debitori dei Bassifondi, tra cui un giovane femboy in gabbia di castità legato vicino alle colonne.",
+      "descrizione_ritorno": "Il vapore dei Bagni di Cenere sale calmo sulle vasche deserte dopo la sconfitta di Kora e Dren. Puoi rilassarti nell'acqua calda o ripulire l'ultima ronda di mercenari nel corridoio sul retro.",
+      "punti": [
+        {
+          "id": "bag_sfida",
+          "titolo": "Affronta Kora & Dren il Bruto (1 vs 2)",
+          "sottotitolo": "Scontro doppio · Catturabile + Flashback III",
+          "tipo": "scontro",
+          "condizioni": {
+            "vieta_flag": "bagni_ripuliti"
+          },
+          "scontro_id": "bagni_coppia"
+        },
+        {
+          "id": "bag_vael",
+          "titolo": "Avvicinati a Vael (Femboy in Gabbia di Castità)",
+          "sottotitolo": "Scegli se liberarlo o reclamarlo al tuo guinzaglio",
+          "tipo": "png",
+          "condizioni": {
+            "richiede_flag": "bagni_ripuliti",
+            "vieta_flag": "vael_risolto"
+          },
+          "azione": "evento_vael"
+        },
+        {
+          "id": "bag_ronda3",
+          "titolo": "Affronta la Ronda dei Tre Mercenari (1 vs 3)",
+          "sottotitolo": "Vera battaglia 1 contro 3 · Sblocca Onda dell'Eclissi!",
+          "tipo": "scontro",
+          "condizioni": {
+            "richiede_flag": "bagni_ripuliti",
+            "vieta_flag": "bagni_ronda3_vinta"
+          },
+          "scontro_id": "bagni_pattuglia_3"
+        },
+        {
+          "id": "bag_riposo_vasca",
+          "titolo": "Scena Alternativa — Bagno Caldo con Sera",
+          "sottotitolo": "Ripulisce l'igiene al 100%, recupera HP e +2 Fiducia Sera",
+          "tipo": "esamina",
+          "condizioni": {
+            "richiede_flag": "bagni_ripuliti"
+          },
+          "esito": "Nuvole dense di vapore sulfureo avvolgono le colonne di marmo nero ora silenziose. Ti sfili gli abiti lasciandoti scivolare lento nell'acqua bollente delle vasche dei Bagni di Cenere mentre la fatica degli scontri si scioglie dai muscoli uno dopo l'altro.\n\nPochi istanti dopo l'aria vibra di scintille viola: **Sera** compare seduta sul bordo di pietra in piena **forma umana**, i capelli scuri umidi di vapore e le gambe nude immerse fino alle ginocchia. Scivola alle tue spalle passandoti le mani calde e l'olio profumato sul collo e sulla schiena mentre ride piano contro il tuo orecchio: «Non abituarti troppo al lusso, mio {Signore/Signora}… lassù nella Corte di Velluto l'acqua brucia molto di più.»",
+          "effetti": {
+            "hp": 40,
+            "igiene": 100,
+            "sera_fiducia": 2
+          }
+        },
+        {
+          "id": "bag_torna",
+          "titolo": "Torna alla Piazza dei Canali",
+          "sottotitolo": "Rientra nel quartiere centrale",
+          "tipo": "uscita",
+          "vai_a": "piazza_canali"
+        }
+      ]
+    },
+    "ponte_chiuse": {
+      "id": "ponte_chiuse",
+      "nome": "Il Ponte delle Chiuse",
+      "zona": "Pista 3 — Bassifondi",
+      "sottotitolo": "Posto di blocco corrotto tra i canali",
+      "bg": "assets/intro_bg.jpg",
+      "descrizione": "Una sbarra ferrata blocca il ponte di pietra sopra le chiuse nere. **Caporale Vance** e **Leda l'Inquisitrice** pretendono 25 monete d'oro o una «perquisizione corporale» da chiunque voglia attraversare.",
+      "descrizione_ritorno": "La sbarra del Ponte delle Chiuse è spezzata e i mercanti attraversano liberi salutandoti con rispetto. Il nome di chi ha ripulito il ponte gira già in tutta Kharven.",
+      "punti": [
+        {
+          "id": "ponte_combatti",
+          "titolo": "Sfida Caporale Vance & Leda l'Inquisitrice (1 vs 2)",
+          "sottotitolo": "Abbatti la dogana corrotta · Leda catturabile + Frustata Incrociata",
+          "tipo": "scontro",
+          "condizioni": {
+            "vieta_flag": "ponte_liberato"
+          },
+          "scontro_id": "ponte_chiuse"
+        },
+        {
+          "id": "ponte_sub",
+          "titolo": "Accetta la Perquisizione Corporale (Scelta Sub)",
+          "sottotitolo": "Eviti lo scontro ma Leda ti perquisisce a fondo (+30 Libido, -8 Dom)",
+          "tipo": "esamina",
+          "condizioni": {
+            "vieta_flag": "ponte_liberato"
+          },
+          "esito": "Appoggi le mani sul parapetto mentre Leda ti sfila gli abiti con calma insolente, accarezzandoti e umiliandoti davanti a Vance finché non ti lasciano passare con il respiro bollente.",
+          "effetti": {
+            "libido": 30,
+            "dom_sub": -8,
+            "galleria": "gal_ponte"
+          }
+        },
+        {
+          "id": "ponte_ritorno",
+          "titolo": "Scena Alternativa — Tributo dei Mercanti Liberi",
+          "sottotitolo": "Disponibile dopo aver liberato il Ponte",
+          "tipo": "esamina",
+          "una_volta": true,
+          "condizioni": {
+            "richiede_flag": "ponte_liberato"
+          },
+          "esito": "La vecchia sbarra ferrata di Vance e Leda è stata divelta e gettata nel canale. Sul Ponte delle Chiuse i carri carichi di spezie, cuoio e seta passano finalmente senza essere perquisiti né spogliati dai doganieri corrotti.\n\nIl capo di una carovana ti riconosce dal ferro del Collare Spezzato e ferma i cavalli proprio davanti a te scendendo con una cassetta sigillata: «Hai ripulito il ponte migliore dei Bassifondi. I mercanti liberi non dimenticano i debiti: tieni **45 monete d'oro** e quest'**Olio Afrodisiaco** appena arrivato dal porto!»",
+          "effetti": {
+            "oro": 45,
+            "item": "olio_caldo",
+            "flag": "ponte_bonus_ritorno"
+          }
+        },
+        {
+          "id": "ponte_torna",
+          "titolo": "Torna alla Piazza dei Canali",
+          "sottotitolo": "Rientra nella Piazza",
+          "tipo": "uscita",
+          "vai_a": "piazza_canali"
+        }
+      ]
+    },
+    "covo_sotterraneo": {
+      "id": "covo_sotterraneo",
+      "nome": "Il Sotterraneo — Primo Covo",
+      "zona": "Base Privata sotto la Taverna",
+      "sottotitolo": "Celle, Stanza BDSM, Equipaggiamento e Consacrazione Sottomesse",
+      "bg": "assets/relics_table.jpg",
+      "descrizione": "Ottavia ti ha consegnato le chiavi della cantina blindata sotto la taverna: pietra asciutta, anelli d'acciaio murati, un braciere acceso e una porta discreta verso i canali. Qui puoi riposare gratis, gestire il Covo, addestrare Prigioniere e consacrarle a Sottomesse.",
+      "punti": [
+        {
+          "id": "covo_gestisci",
+          "titolo": "Apri Gestione Covo & Stanze",
+          "sottotitolo": "Espandi Celle, Stanza BDSM, Alcova e assegna mansioni",
+          "tipo": "missione",
+          "azione": "apri_covo"
+        },
+        {
+          "id": "covo_prig",
+          "titolo": "Prigioniere, Sottomesse & Modifica (14 Slot)",
+          "sottotitolo": "Equipaggia vestiti/vincoli/giochi, addestra o consacra a Sottomessa",
+          "tipo": "png",
+          "azione": "apri_prigioniere"
+        },
+        {
+          "id": "covo_sala_clinica",
+          "titolo": "🩺 Sala Clinica del Covo (50 Procedure -35% & Visite Gratis)",
+          "sottotitolo": "Esegui potenziamenti clinici permanenti sulle tue Sub a prezzo scontato o visite libere",
+          "tipo": "png",
+          "azione": "medical_covo"
+        },
+        {
+          "id": "covo_baule",
+          "titolo": "Baule del Sotterraneo (Deposito Infinito)",
+          "sottotitolo": "Deposita o preleva oggetti per liberare slot nella tua Borsa da viaggio",
+          "tipo": "esamina",
+          "azione": "apri_baule_covo"
+        },
+        {
+          "id": "covo_tenda",
+          "titolo": "Sessione Privata o di Gruppo (Alcova / Tenda)",
+          "sottotitolo": "Interagisci con Sera e/o le tue prigioniere e sottomesse",
+          "tipo": "png",
+          "azione": "apri_tenda"
+        },
+        {
+          "id": "covo_riposo",
+          "titolo": "Dormi nel tuo Covo (Gratis · 7 Ore · Full ENE/HP/MP)",
+          "sottotitolo": "Recupera 100% Sonno/Energie, HP, MP e fa riposare le tue Sub",
+          "tipo": "esamina",
+          "esito": "Chiudi la porta ferrata del Sotterraneo e dormi al sicuro: le forze tornano al massimo mentre il tuo Covo lavora per te.",
+          "azione": "dormi_covo"
+        },
+        {
+          "id": "covo_stalla_hucow",
+          "titolo": "🐄 Stalla Hucow & Cavallina a 4 Zampe (Mungitura Fluidi)",
+          "sottotitolo": "Lega Sub o PG sulla cavallina + Fuck Machine: raccogli Sperma, Latte Hucow e Squirt!",
+          "tipo": "evento",
+          "azione": "apri_stalla_hucow",
+          "reqRoom": "stalla_hucow"
+        },
+        {
+          "id": "covo_lab_alchemico",
+          "titolo": "⚗ Laboratorio Alchemico & Cantina Fluidi",
+          "sottotitolo": "Vendi Sperma > Latte > Squirt oppure distilla Lubrificanti, Gel Afrodisiaco ed Elisir",
+          "tipo": "negozio",
+          "azione": "apri_lab_alchemico",
+          "reqRoom": "laboratorio_alchemico"
+        },
+        {
+          "id": "covo_bagno_turco",
+          "titolo": "♨ Bagno Turco / Sala Vapore Privata",
+          "sottotitolo": "Lava e olia PG e Sub: Igiene 100%, -25 Stress e +15% Elasticità pre-allenamento",
+          "tipo": "evento",
+          "azione": "apri_bagno_turco",
+          "reqRoom": "bagno_turco"
+        },
+        {
+          "id": "covo_sala_specchi",
+          "titolo": "🪞 Sala Specchi, Manichini 1-Clic & Cucito Gratis",
+          "sottotitolo": "Salva 3 Manichini Set, guarda il commento live allo specchio e ripara abiti GRATIS",
+          "tipo": "esamina",
+          "azione": "apri_sala_specchi",
+          "reqRoom": "sala_specchi"
+        },
+        {
+          "id": "covo_celle_iso",
+          "titolo": "🔒 Celle d'Isolamento & Gabbie (Spezza Ribelli)",
+          "sottotitolo": "Chiudi una Sub ribelle per 6h o 12h: resoconto finale con calo orgoglio e +Obbedienza",
+          "tipo": "evento",
+          "azione": "apri_celle_iso",
+          "reqRoom": "celle_isolamento"
+        },
+        {
+          "id": "covo_salone_vip",
+          "titolo": "🛋 Salone Privé VIP — Mobili Umani",
+          "sottotitolo": "Esponi Sub come sgabelli, poggiapiedi e tavolini vivi per clienti VIP ad alta paga",
+          "tipo": "evento",
+          "azione": "apri_salone_vip",
+          "reqRoom": "salone_vip"
+        },
+        {
+          "id": "covo_cortile_5",
+          "titolo": "🏛 Giardino & Cortile d'Esposizione (Tenuta #5)",
+          "sottotitolo": "6 strutture esterne (Solo Sguardi / Uso Pubblico), Offerte Nobili ×3, entra o fatti legare!",
+          "tipo": "evento",
+          "azione": "apri_cortile_5",
+          "reqRoom": "cortile_esposizione"
+        },
+        {
+          "id": "covo_esci",
+          "titolo": "Risali alla Taverna di Ottavia",
+          "sottotitolo": "Torna alla Lanterna Spenta",
+          "tipo": "uscita",
+          "vai_a": "taverna_ottavia"
+        }
+      ]
+    },
+    "darsena_mastini": {
+      "id": "darsena_mastini",
+      "nome": "La Darsena dei Mastini",
+      "zona": "Boss Finale — Capitolo 1",
+      "sottotitolo": "Sede del Capo dei Mastini del Canale",
+      "bg": "assets/intro_bg.jpg",
+      "descrizione": "Una grande darsena coperta illuminata da bracieri rossi sull'acqua nera. In fondo al molo **Marrok, Capo dei Mastini**, ti aspetta con la sua Guardia Scelta: sul petto porta il **Primo Sigillo d'Ossidiana**.",
+      "descrizione_ritorno": "La Darsena dei Mastini porta ormai il tuo stemma. Con il Primo Sigillo in pugno la salita verso la **Corte di Velluto (Capitolo 2)** è pronta, e puoi continuare liberamente a esplorare, equipaggiare e addestrare a Kharven.",
+      "punti": [
+        {
+          "id": "dars_boss",
+          "titolo": "Affronta Marrok & Guardia Scelta (BOSS 1 vs 2)",
+          "sottotitolo": "Conquista il Primo Sigillo d'Ossidiana + Flashback IV!",
+          "tipo": "scontro",
+          "condizioni": {
+            "vieta_flag": "capitolo_1_completato"
+          },
+          "scontro_id": "boss_marrok"
+        },
+        {
+          "id": "dars_cap2_preview",
+          "titolo": "Osserva la Scalinata verso la Corte di Velluto",
+          "sottotitolo": "Capitolo 1 Completato — Verso il Capitolo 2",
+          "tipo": "esamina",
+          "condizioni": {
+            "richiede_flag": "capitolo_1_completato"
+          },
+          "esito": "Oltre i bracieri spenti della Darsena di Marrok si innalza l'imponente scalinata di marmo venato che conduce fuori dai canali verso i palazzi sospesi del secondo quartiere: **La Corte di Velluto**. Le enormi ante dorate portano ancora il sigillo dei Quattro Vicari, ma davanti al **Primo Sigillo d'Ossidiana** che pulsa al tuo petto le serrature runiche fremono già pronte a cedere.\n\nIn lontananza, oltre la nebbia cremisi, brillano le finestre illuminate dei saloni d'asta, delle logge nobiliari e dei palazzi dove i Vicari hanno nascosto il secondo frammento del tuo antico potere. Puoi restare nei Bassifondi quanto vuoi per conquistare la Fossa Clandestina, completare le 5 Taglie, potenziare te e le tue Sub nei 6 Reparti Clinici e raccogliere tutti i Set prima di salire verso il **Capitolo 2**!"
+        },
+        {
+          "id": "dars_torna",
+          "titolo": "Torna alla Piazza dei Canali",
+          "sottotitolo": "Rientra liberamente a Kharven",
+          "tipo": "uscita",
+          "vai_a": "piazza_canali"
+        }
+      ]
+    },
+    "ambulatorio_cerusica": {
+      "id": "ambulatorio_cerusica",
+      "nome": "Ambulatorio della Cerusica",
+      "zona": "Bassifondi — Alchimia Clinica",
+      "sottotitolo": "Dottoressa Vespera — Ispezioni, Speculum, Enema, Sounding & Strumenti",
+      "bg": "assets/relics_table.jpg",
+      "descrizione": "Un salone di pietra levigata illuminato da lampade a olio bianco, dove odore di erbe antisettiche si mescola a olio caldo e cuoio sterile. Al centro domina un **lettino clinico in ferro battuto con staffe regolabili**, accanto a vetrine piene di **speculum a vite, sonde d'argento per sounding, sacche da enema e apribocca metallici**.\n\n**Dottoressa Vespera** si infila lentamente un paio di guanti chirurgici in lattice nero, osservandoti sopra gli occhiali d'ottone: «Qui non faccio chiacchiere. Che tu voglia acquistare strumenti seri, farmi visitare una tua prigioniera o salire personalmente sulle staffe come paziente, scegli la procedura.»",
+      "punti": [
+        {
+          "id": "amb_reparti",
+          "titolo": "🩺 I 6 Reparti Clinici di Vespera (50 Procedure & Bonus Permanenti)",
+          "sottotitolo": "Potenziamenti permanenti su Sub (Elasticità, -Dolore, Spezza Limiti, Metabolismo) e sul PG!",
+          "tipo": "png",
+          "azione": "clinic_catalog_amb"
+        },
+        {
+          "id": "amb_piercing",
+          "titolo": "💎 Studio Piercing Intimi & BDSM (24 Tipi · PG & Sub)",
+          "sottotitolo": "PA, Reverse PA, Ampallang, VCH, Labia, Capezzoli, Septum… con scenetta dolore e stato Fresco 12–24h",
+          "tipo": "png",
+          "azione": "apri_piercing_studio"
+        },
+        {
+          "id": "amb_siero_fem",
+          "titolo": "🥛🎀 Siero Lattazione, Pompe & Studio Femminilizzazione",
+          "sottotitolo": "Siero Hucow permanente, Pompe a Vuoto (Seno/Clito/Cazzo) e servizi Sissy/Femboy (PG & Sub)",
+          "tipo": "png",
+          "azione": "apri_clinic_services"
+        },
+        {
+          "id": "amb_shop",
+          "titolo": "Catalogo Clinico (Speculum, Enema, Sounding, Apribocca)",
+          "sottotitolo": "Acquista strumenti Medical Play per te, per le prigioniere e per il Covo",
+          "tipo": "negozio",
+          "azione": "shop_ambulatorio"
+        },
+        {
+          "id": "amb_visita_dom",
+          "titolo": "Visita Clinica Libera su una Sub (4 Fasi · 30 Oro)",
+          "sottotitolo": "Sessione narrativa libera (Speculum, Enema, Sounding, E-Stim)",
+          "tipo": "png",
+          "azione": "medical_dom_ambulatorio"
+        },
+        {
+          "id": "amb_relazione_vespera",
+          "titolo": "💋 Fuori Orario con Vespera (Relazione a Fasi)",
+          "sottotitolo": "Avanza nella relazione privata con Vespera/Vespero (3 gradi, scene a fasi & bonus permanenti)",
+          "tipo": "evento",
+          "azione": "relazione_vespera"
+        },
+        {
+          "id": "amb_visita_sub",
+          "titolo": "🔒 Affidati alla Visita da Sub (Zero Controllo · A Sorpresa!)",
+          "sottotitolo": "Legato sulle staffe: decide tutto Vespera/Vespero (o Sera!) tra strumenti, pompe e castità",
+          "tipo": "png",
+          "azione": "medical_sub_ambulatorio"
+        },
+        {
+          "id": "amb_torna",
+          "titolo": "Esci nella Piazza dei Canali",
+          "sottotitolo": "Torna nel quartiere centrale",
+          "tipo": "uscita",
+          "vai_a": "piazza_canali"
+        }
+      ],
+      "descrizione_giorno": "Nella luce pulita del giorno l'**Ambulatorio della Cerusica** risplende di acciaio sterile e boccette ordinate lungo le mensole. **Dottoressa Vespera** aggiorna i suoi referti clinici accanto al lettino in ferro battuto con le staffe pronte per visite, procedure permanenti e potenziamenti.",
+      "descrizione_notte": "Di notte le lampade a olio bianco dell'**Ambulatorio della Cerusica** proiettano ombre taglienti sul lettino con le staffe d'acciaio. È l'ora in cui Vespera accoglie i pazienti più discreti dei Bassifondi e della Corte di Velluto per esperimenti di dilatazione, elettrostimolazione e riprogrammazione nervosa."
+    }
+  },
+  "covi_tiers": [
+    {
+      "id": "sotterraneo",
+      "rank": 0,
+      "nome": "1 · Cantina della Lanterna Spenta",
+      "npc": "Ottavia",
+      "npc_where": "Taverna della Lanterna Spenta",
+      "costo": 0,
+      "cap": 3,
+      "bonus_oro": 1.0,
+      "stress_red": 10,
+      "ep_bonus": 0,
+      "req_txt": "Gratuita dopo il debito con Ottavia/Ottavio.",
+      "unlocks": [
+        "celle",
+        "alcova"
+      ],
+      "desc": "Cantina blindata sotto la taverna. Capienza: 3 Sub. Spazi base: Celle, Baule, Alcova semplice."
+    },
+    {
+      "id": "magazzino_darsena",
+      "rank": 1,
+      "nome": "2 · Magazzino Blindato della Darsena",
+      "npc": "Mastro Bardo, Sensale dei Moli",
+      "npc_where": "Piazza dei Canali",
+      "costo": 320,
+      "cap": 5,
+      "bonus_oro": 1.2,
+      "stress_red": 14,
+      "ep_bonus": 1,
+      "req_txt": "Nessun requisito extra · Permuta 100% dalla sede precedente!",
+      "unlocks": [
+        "celle",
+        "alcova",
+        "stanza_bdsm",
+        "stalla_hucow",
+        "sala_specchi"
+      ],
+      "desc": "Magazzino rinforzato sul porto (5 Sub, +1 EP). Sblocca: **Sala Impatto & Frusta**, **Stalla Hucow & Cavallina**, **Sala Specchi & Camerino**!"
+    },
+    {
+      "id": "casa_pietra",
+      "rank": 2,
+      "nome": "3 · Casa di Pietra sui Canali",
+      "npc": "Notaio Ferri",
+      "npc_where": "Fiera dei Mercanti (Giorno) / Piazza",
+      "costo": 680,
+      "cap": 8,
+      "bonus_oro": 1.4,
+      "stress_red": 18,
+      "ep_bonus": 2,
+      "req_txt": "Almeno Lv.3 o 15 Reputazione totale · Permuta 100%!",
+      "req": {
+        "lv_or_rep": [
+          3,
+          15
+        ]
+      },
+      "unlocks": [
+        "celle",
+        "alcova",
+        "stanza_bdsm",
+        "stalla_hucow",
+        "sala_specchi",
+        "sala_clinica",
+        "sala_shibari",
+        "bagno_turco",
+        "laboratorio_alchemico"
+      ],
+      "desc": "Dimora fortificata sui canali (8 Sub, +2 EP). Aggiunge: **Sala Clinica Privata**, **Sala Shibari**, **Bagno Turco / Vapore**, **Laboratorio Alchemico**!"
+    },
+    {
+      "id": "villa_lanterne",
+      "rank": 3,
+      "nome": "4 · Villa delle Lanterne Cremisi",
+      "npc": "Tenutaria del Palco del Vizio",
+      "npc_where": "Palco del Vizio (Notte)",
+      "costo": 1250,
+      "cap": 12,
+      "bonus_oro": 1.65,
+      "stress_red": 24,
+      "ep_bonus": 3,
+      "req_txt": "Almeno 25 Timore/Preda o Lv.5 · Permuta 100%!",
+      "req": {
+        "lv_or_rep": [
+          5,
+          25
+        ]
+      },
+      "unlocks": [
+        "celle",
+        "alcova",
+        "stanza_bdsm",
+        "stalla_hucow",
+        "sala_specchi",
+        "sala_clinica",
+        "sala_shibari",
+        "bagno_turco",
+        "laboratorio_alchemico",
+        "camera_sospensioni",
+        "celle_isolamento",
+        "salone_vip"
+      ],
+      "desc": "Residenza proibita con cortile interno (12 Sub, +3 EP). Aggiunge: **Camera delle Sospensioni**, **Celle d'Isolamento** e **Salone Privé VIP (Mobili Umani)**!"
+    },
+    {
+      "id": "tenuta_ossidiana",
+      "rank": 4,
+      "nome": "5 · La Tenuta d'Ossidiana",
+      "npc": "Emissario della Corte di Velluto",
+      "npc_where": "Piazza dei Canali (Notte)",
+      "costo": 2200,
+      "cap": 20,
+      "bonus_oro": 2.0,
+      "stress_red": 32,
+      "ep_bonus": 5,
+      "req_txt": "Almeno Lv.7 o 45 Reputazione o Marrok sconfitto · Permuta 100%!",
+      "req": {
+        "lv_or_rep": [
+          7,
+          45
+        ],
+        "or_flag": "capitolo_1_completato"
+      },
+      "unlocks": [
+        "celle",
+        "alcova",
+        "stanza_bdsm",
+        "stalla_hucow",
+        "sala_specchi",
+        "sala_clinica",
+        "sala_shibari",
+        "bagno_turco",
+        "laboratorio_alchemico",
+        "camera_sospensioni",
+        "celle_isolamento",
+        "salone_vip",
+        "cortile_esposizione"
+      ],
+      "desc": "La più grande residenza dei Bassifondi (20 Sub, +5 EP, ×2 rendite). Include TUTTE le stanze più l'esclusivo **Giardino & Cortile d'Esposizione**!"
+    }
+  ],
+  "mercato_schiavi": [
+    {
+      "id": "sch_loren",
+      "nome": "Loren, Femboy in Gabbia",
+      "archetipo": "Femboy",
+      "genere": "uomo",
+      "prezzo": 190,
+      "forza": 9,
+      "magia": 14,
+      "obbedienza": 72,
+      "stress": 8,
+      "rango": "prigioniera",
+      "ruolo": "Taverna / Club / Piacere",
+      "note": "Snello, parigine a rete e gabbia di castità in acciaio chiusa a chiave: pronto a servire in ginocchio.",
+      "equip_init": {
+        "gambe": "calze_rete",
+        "castita": "gabbia_castita"
+      }
+    },
+    {
+      "id": "sch_kuro",
+      "nome": "Kuro, Pet Umano Addestrato",
+      "archetipo": "Pet Umano",
+      "genere": "uomo",
+      "prezzo": 230,
+      "forza": 13,
+      "magia": 7,
+      "obbedienza": 78,
+      "stress": 10,
+      "rango": "prigioniera",
+      "ruolo": "Servitù Taverna (+Bonus Petplay) / Covo",
+      "note": "Addestrato a quattro zampe con maschera, guanti a zampa e plug con coda di volpe.",
+      "equip_init": {
+        "viso": "maschera_pet",
+        "polsi": "guanti_zampa",
+        "posteriore": "plug_coda_volpe"
+      }
+    },
+    {
+      "id": "sch_elena",
+      "nome": "Elena, Ponygirl da Soma",
+      "archetipo": "Ponygirl",
+      "genere": "donna",
+      "prezzo": 280,
+      "forza": 17,
+      "magia": 6,
+      "obbedienza": 75,
+      "stress": 12,
+      "rango": "prigioniera",
+      "ruolo": "Trasporto Ponyplay (+Storage) / Bottega",
+      "note": "Gambe scolpite, finimenti completi da ponyplay, morso e coda equina: abilita subito le Bisacce da Soma!",
+      "equip_init": {
+        "torace": "finimenti_pony",
+        "bocca": "briglia_morso_pony",
+        "posteriore": "plug_coda_equina"
+      }
+    },
+    {
+      "id": "sch_mira",
+      "nome": "Mira, Paziente Ribelle",
+      "archetipo": "Cortigiana",
+      "genere": "donna",
+      "prezzo": 210,
+      "forza": 11,
+      "magia": 12,
+      "obbedienza": 55,
+      "stress": 14,
+      "rango": "prigioniera",
+      "ruolo": "Ambulatorio / Club / Sottomissione",
+      "note": "Orgogliosa e provocante: cede in fretta sul lettino della Sala Clinica.",
+      "equip_init": {
+        "torace": "camice_aperto",
+        "collo": "collare_ferro"
+      }
+    }
+  ],
+  "forniture_bdsm": [
+    {
+      "id": "croce_andrea",
+      "nome": "Croce di Sant'Andrea",
+      "costo": 120,
+      "tier": "sotterraneo",
+      "holds": [
+        "bondage",
+        "impatto"
+      ],
+      "desc": "Blocca polsi e caviglie a X: tiene ferma automaticamente la Sub in Bondage e Impatto (-20% Dolore, nessun aiutante necessario)."
+    },
+    {
+      "id": "panca_ceppi",
+      "nome": "Panca BDSM con Ceppi & Anelli",
+      "costo": 160,
+      "tier": "sotterraneo",
+      "holds": [
+        "gola",
+        "anale"
+      ],
+      "desc": "Blocca busto e bacino esposti: tiene ferma la Sub in Gola, Dilatazione Anale e Fisting Anale (-22% Dolore)."
+    },
+    {
+      "id": "stanghe_pony",
+      "nome": "Stanghe da Stalla Ponyplay",
+      "costo": 150,
+      "tier": "casa_pietra",
+      "holds": [
+        "pet"
+      ],
+      "desc": "Richiede Casa di Pietra+: fissa redini e finimenti tenendo in posizione la Sub durante Petplay & Ponyplay."
+    },
+    {
+      "id": "lettino_staffe",
+      "nome": "Lettino Clinico con Staffe",
+      "costo": 190,
+      "tier": "sotterraneo",
+      "holds": [
+        "medical"
+      ],
+      "desc": "Staffe in acciaio e cinghie: blocca completamente la Sub per Speculum, Enema e Sounding (-25% Dolore)."
+    },
+    {
+      "id": "carrucola_sosp",
+      "nome": "Carrucola da Sospensione",
+      "costo": 220,
+      "tier": "casa_pietra",
+      "holds": [
+        "bondage",
+        "edging"
+      ],
+      "desc": "Richiede Casa di Pietra+: sospensione controllata per Edging Estremo e Bondage (-25% Dolore)."
+    },
+    {
+      "id": "cavalletto_mecc",
+      "nome": "Cavalletto da Doppio Riempimento",
+      "costo": 290,
+      "tier": "palazzetto_velluto",
+      "holds": [
+        "anale",
+        "edging"
+      ],
+      "desc": "Richiede Palazzetto di Velluto: immobilizza la Sub ad angolo perfetto per DP e Doppio Anale 12 Step (-30% Dolore!)."
+    }
+  ]
+}

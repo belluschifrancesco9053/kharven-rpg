@@ -26,7 +26,25 @@ window.KharvenMedia = (() => {
     return String(path || '').replace(/^\.\//, '');
   }
 
-  function find(path) {
+  const ALIASES = {
+    'assets/pg/uomo': ['assets/pg/pg_uomo'],
+    'assets/pg/uomo_scomposto': ['assets/pg/pg_uomo_scomposto'],
+    'assets/pg/uomo_nudo': ['assets/pg/pg_uomo_nudo'],
+    'assets/sera/succubus_umana': ['assets/sera/sera_umana'],
+    'assets/sera/succubus_piccola': ['assets/sera/sera_piccola', 'assets/sera/sera_umana'],
+    'assets/sera/succubus_nuda': ['assets/sera/sera_nuda'],
+    'assets/sera/succubus': ['assets/sera/sera_umana'],
+    'assets/slaves/prig_rossa': ['assets/enemies/rossa'],
+    'assets/slaves/sch_rossa': ['assets/enemies/rossa'],
+    'assets/slaves/rossa': ['assets/enemies/rossa'],
+    'assets/gallery/cg_rossa': ['assets/gallery/gallery_01'],
+    'assets/gallery/gal_rossa': ['assets/gallery/gallery_01', 'assets/gallery/cg_rossa'],
+    'assets/gallery/gallery_01': ['assets/gallery/cg_rossa'],
+    'assets/bestiary/rissa_taverna': ['assets/enemies/strozzino'],
+    'assets/bestiary/magazzino_rossa': ['assets/enemies/rossa']
+  };
+
+  function direct(path) {
     const p = normalize(path);
     if (!p) return null;
     if (files.has(p)) return p;
@@ -34,6 +52,17 @@ window.KharvenMedia = (() => {
     for (const ext of EXTS) {
       const candidate = base + '.' + ext;
       if (files.has(candidate)) return candidate;
+    }
+    return null;
+  }
+
+  function find(path) {
+    const hit = direct(path);
+    if (hit) return hit;
+    const base = normalize(path).replace(EXT_RE, '');
+    for (const alias of ALIASES[base] || []) {
+      const fallback = direct(alias);
+      if (fallback) return fallback;
     }
     return null;
   }

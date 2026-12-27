@@ -11,6 +11,8 @@ MANIFEST = ASSETS / "manifest.json"
 
 
 def main():
+    for folder in ("maps", "enemies"):
+        (ASSETS / folder).mkdir(parents=True, exist_ok=True)
     files = []
     for p in ASSETS.rglob("*"):
         if not p.is_file() or p == MANIFEST:

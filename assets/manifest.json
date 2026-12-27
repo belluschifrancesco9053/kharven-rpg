@@ -3,6 +3,13 @@
   "files": [
     "assets/account_bg.jpg",
     "assets/account_crest.png",
+    "assets/enemies/rossa.png",
+    "assets/enemies/rossa_esposta.png",
+    "assets/enemies/rossa_scomposta.png",
+    "assets/enemies/strozzino.png",
+    "assets/enemies/strozzino_esposto.png",
+    "assets/enemies/strozzino_scomposto.png",
+    "assets/gallery/gallery_01.jpg",
     "assets/icons/icon-192.png",
     "assets/icons/icon-512.png",
     "assets/icons/icon-maskable-512.png",
@@ -37,8 +44,16 @@
     "assets/locations/taverna_ottavia.jpg",
     "assets/locations/tenuta_ossidiana.jpg",
     "assets/locations/villa_lanterne.jpg",
+    "assets/maps/mappa_kharven.jpg",
+    "assets/npcs/ottavia.png",
+    "assets/npcs/ottavia_nuda.png",
+    "assets/pg/pg_uomo.png",
+    "assets/pg/pg_uomo_nudo.png",
+    "assets/pg/pg_uomo_scomposto.png",
     "assets/recovery_key.png",
     "assets/relics_table.jpg",
+    "assets/sera/sera_nuda.png",
+    "assets/sera/sera_umana.png",
     "assets/title_hero.jpg"
   ]
 }

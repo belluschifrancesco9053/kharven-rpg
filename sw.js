@@ -1,18 +1,20 @@
-const CACHE_NAME = 'kharven-v2-2-offline-v1';
+const CACHE_NAME = 'kharven-v3-0-offline-v1';
 const CORE = [
   './',
   './index.html',
-  './style.css?v=2.2.0',
-  './audio.js?v=2.2.0',
-  './js/media.js?v=2.2.0',
-  './js/core.js?v=2.2.0',
-  './js/cloud.js?v=2.2.0',
-  './js/clinic.js?v=2.2.0',
-  './js/covo.js?v=2.2.0',
-  './js/story.js?v=2.2.0',
-  './js/combat.js?v=2.2.0',
-  './js/nightlife.js?v=2.2.0',
-  './js/ui_init.js?v=2.2.0',
+  './style.css?v=3.0.0',
+  './v3.css?v=3.0.0',
+  './audio.js?v=3.0.0',
+  './js/media.js?v=3.0.0',
+  './js/core.js?v=3.0.0',
+  './js/cloud.js?v=3.0.0',
+  './js/clinic.js?v=3.0.0',
+  './js/covo.js?v=3.0.0',
+  './js/story.js?v=3.0.0',
+  './js/combat.js?v=3.0.0',
+  './js/nightlife.js?v=3.0.0',
+  './js/ui_init.js?v=3.0.0',
+  './js/v3.js?v=3.0.0',
   './manifest.json',
   './assets/manifest.json'
 ];
@@ -22,7 +24,7 @@ const DATA = [
   'commissions','skills_tree','sera_demon','nonsex_enemy_moves','cnc_defeats','piercings',
   'clinic_sub_visits','clinic_services','properties','dungeons','private_sessions',
   'bounties','clinic_procedures','nightlife'
-].map(n => './data/' + n + '.json?v=2.2.0');
+].map(n => './data/' + n + '.json?v=3.0.0');
 
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {

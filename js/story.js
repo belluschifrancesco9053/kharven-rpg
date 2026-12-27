@@ -385,7 +385,7 @@ function placeLocationHero() {
   const hero = $('loc-hero'), col = $('story-col'), el = $('story-feed');
   if (!hero || !col || !el) return;
   const current = el.querySelector('[data-current-scene]');
-  if (window.innerWidth <= 860 && state && !state.combat && current) {
+  if (window.innerWidth <= 860 && state && !state.combat && current && !document.body.classList.contains('kharven-v3')) {
     el.insertBefore(hero, current);
   } else if (hero.parentNode !== col) {
     col.insertBefore(hero, col.firstChild);
@@ -572,7 +572,7 @@ function renderHud() {
   $('hud-cls').textContent = state.classe_nome + ' · Lv.' + s.lv;
   if ($('hud-lv-mob')) $('hud-lv-mob').textContent = 'Lv.' + s.lv;
   if ($('pg-avatar-init')) $('pg-avatar-init').textContent = (state.nome || 'V').charAt(0).toUpperCase();
-  if (window.__khPgAvatarKey !== state.genere && window.KharvenMedia && state.genere) { window.__khPgAvatarKey = state.genere; window.KharvenMedia.resolveAny(['assets/pg/' + state.genere]).then(u => { const im = $('pg-avatar-img'); if (u && im) { im.src = u; im.hidden = false; const fb = $('pg-avatar-init'); if (fb) fb.hidden = true; } }); }
+  if (window.__khPgAvatarKey !== state.genere && window.KharvenMedia && state.genere) { window.__khPgAvatarKey = state.genere; window.KharvenMedia.resolveAny(['assets/pg/pg_' + state.genere, 'assets/pg/' + state.genere]).then(u => { const im = $('pg-avatar-img'); if (u && im) { im.src = u; im.hidden = false; const fb = $('pg-avatar-init'); if (fb) fb.hidden = true; } }); }
   $('hud-time').textContent = formatClock() + ' · ' + weatherHudBadge();
   const h = STORY.hubs[state.hub];
   $('hud-place').textContent = adaptNpcText(h ? h.nome : state.hub);
@@ -610,7 +610,7 @@ function renderHud() {
     $('sera-buff').textContent = (window.innerWidth <= 860 ? 'Scheda ▸' : 'Tocca per Scheda Demoniaca & Richiama ▸');
     const seraKey = fd.genere === 'uomo' ? 'incubus' : (fd.genere === 'futa' ? 'futa' : 'succubus');
     const seraComb = seraKey + '_' + (state.sera.forma || 'piccola');
-    if (window.__khSeraIconKey !== seraComb && window.KharvenMedia) { window.__khSeraIconKey = seraComb; window.KharvenMedia.resolveAny(['assets/sera/' + seraComb]).then(u => { const im = $('sera-bar-img'), em = $('sera-bar-emoji'); if (u && im) { im.src = u; im.hidden = false; if (em) em.hidden = true; } }); }
+    if (window.__khSeraIconKey !== seraComb && window.KharvenMedia) { window.__khSeraIconKey = seraComb; window.KharvenMedia.resolveAny(['assets/sera/' + seraComb].concat(seraKey === 'succubus' ? ['assets/sera/sera_' + (state.sera.forma === 'umana' ? 'umana' : 'piccola'), 'assets/sera/sera_umana'] : [])).then(u => { const im = $('sera-bar-img'), em = $('sera-bar-emoji'); if (u && im) { im.src = u; im.hidden = false; if (em) em.hidden = true; } }); }
   } else {
     $('sera-state').textContent = 'Dormiente nel Marchio';
     $('sera-buff').textContent = 'Tocca il Marchio nella Stanza 3 per risvegliare Sera';

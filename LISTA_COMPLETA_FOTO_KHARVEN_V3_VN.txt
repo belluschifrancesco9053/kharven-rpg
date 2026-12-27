@@ -1,0 +1,232 @@
+KHARVEN v3 (VISUAL NOVEL + MAPPA + COMBATTIMENTO VISIVO)
+========================================================
+LISTA COMPLETA DI TUTTE LE IMMAGINI NECESSARIE
+
+REGOLE DI FORMATO (IMPORTANTE!)
+-------------------------------
+1. SFONDI, MAPPE, CG, TROFEI, RELIQUIE, PIERCING -> JPG o WEBP (sfondo pieno).
+2. PERSONAGGI IN SCENA E IN LOTTA (PG, Sera, PNG, Nemici, Prigioniere/Schiavi, Set)
+   -> PNG CON SFONDO TRASPARENTE (verticale 3:4, es. 768x1024).
+   Serve il trasparente per farli apparire SOPRA gli sfondi dei 30 luoghi senza riquadri.
+   - Il PROTAGONISTA guarda verso DESTRA (sta a sinistra dello schermo in lotta).
+   - NEMICI e PNG guardano verso SINISTRA o frontali (stanno a destra/centro).
+
+GIA' PRONTI NEL GIOCO (NON SERVE RIFARLI):
+- 30 sfondi dei luoghi in assets/locations/ (16:9) -> TUTTI PRESENTI!
+- 6 grafiche base di apertura/account -> TUTTE PRESENTI!
+
+========================================================
+A) MAPPE INTERATTIVE (2 immagini - 16:9 JPG/WEBP, SENZA SCRITTE)
+========================================================
+1. mappa_kharven.jpg
+   -> Mappa illustrata dei quartieri di Kharven (Taverna, Piazza dei Canali, Magazzino del Sale,
+      Darsena, Ponte delle Chiuse, Bagni di Cenere, Ambulatorio, Fossa, Mercato, Covo,
+      Villa delle Lanterne, Tenuta d'Ossidiana). Senza testo: i pin cliccabili li metto io.
+2. mappa_covo.jpg
+   -> Pianta/spaccato illustrato del Covo Sotterraneo con le stanze cliccabili (Alcova,
+      Stanza BDSM, Sala Shibari, Camera Sospensioni, Stalla Hucow, Celle Isolamento,
+      Sala Clinica, Sala Specchi, Laboratorio Alchemico, Bagno Turco, Cortile Esposizione).
+      Senza testo.
+
+========================================================
+B) PROTAGONISTA - assets/pg/ (PNG TRASPARENTE, 3:4, rivolto a DESTRA)
+========================================================
+Base obbligatoria per tutti i generi giocabili (10 PNG):
+- pg_uomo.png               (vestito)
+- pg_uomo_scomposto.png     (abiti strappati in lotta)
+- pg_uomo_nudo.png          (nudo completo)
+- pg_donna.png              (vestita)
+- pg_donna_scomposta.png    (abiti strappati in lotta)
+- pg_donna_nuda.png         (nuda completa)
+- pg_futa.png               (vestita)
+- pg_futa_scomposta.png     (abiti strappati in lotta)
+- pg_futa_nuda.png          (nuda completa)
+- pg_uomo_fem.png           (variante femboy/sissy)
+
+(Nota: per partire subito con il prototipo bastano anche solo le 3 del genere che vuoi testare per primo!)
+
+========================================================
+C) SERA - DEMONE DEL MARCHIO - assets/sera/ (PNG TRASPARENTE, 3:4)
+========================================================
+9 PNG (3 forme x 3 stadi):
+- succubus_piccola.png, succubus_umana.png, succubus_nuda.png
+- incubus_piccola.png,  incubus_umana.png,  incubus_nuda.png
+- futa_piccola.png,     futa_umana.png,     futa_nuda.png
+
+========================================================
+D) PERSONAGGI PNG FISSI - assets/npcs/ (PNG TRASPARENTE, 3:4)
+========================================================
+8 PNG base (+ 8 varianti _nudo opzionali per le scene spinte):
+- ottavia.png          (+ ottavia_nuda.png)
+- ottavio.png          (+ ottavio_nudo.png)
+- vespera.png          (+ vespera_nuda.png)
+- vespero.png          (+ vespero_nudo.png)
+- fabbro.png           (+ fabbro_nudo.png)
+- sarto.png            (+ sarto_nudo.png)
+- bottegaio.png        (+ bottegaio_nudo.png)
+- emissario_corte.png  (+ emissario_corte_nudo.png)
+
+========================================================
+E) NEMICI IN COMBATTIMENTO - assets/enemies/ (PNG TRASPARENTE, 3:4, rivolti a SINISTRA)
+========================================================
+Per ogni nemico/scontro, l'ideale sono 3 STADI:
+  <id>.png (integro) | <id>_scomposto.png (abiti strappati) | <id>_esposto.png (nudo/sottomesso)
+(Se vuoi velocizzare sugli scontri minori, ne basta 1 sola e il gioco la usa per tutto lo scontro!)
+
+Storia principale (6 scontri -> 6 base, o 18 con tutti i 3 stadi):
+1. rissa_taverna        (Due Strozzini dei Mastini)
+2. magazzino_rossa      (Rossa la Tagliagole & Sgherro del Sale)
+3. bagni_coppia         (Kora la Frustatrice & Dren il Bruto)
+4. bagni_pattuglia_3    (Ronda dei Tre Mercenari)
+5. ponte_chiuse         (Caporale Vance & Leda l'Inquisitrice)
+6. boss_marrok          (BOSS — Marrok, Capo dei Mastini)
+
+Taglie della Bacheca (5 scontri -> 5 base, o 15 con i 3 stadi):
+7.  taglia_vicoli_lv1   (Vex / Tagliagole dei Vicoli)
+8.  taglia_pattuglia_lv2 (Lyssa / Pattuglia Estorsori)
+9.  taglia_cappella_lv3 (Sorella Mirella, Cappella Sconsacrata)
+10. taglia_chiatte_lv4  (Il Macellaio delle Chiatte & Sable)
+11. taglia_corvus_lv5   (Ser Corvus & Yvette)
+
+Fossa Clandestina (7 scontri -> 7 base, o 21 con i 3 stadi):
+12. fossa_quick_1       (Incontro a Scommessa)
+13. fossa_quick_naked   (Lotta Svestita)
+14. fossa_champ_1       (Rank 1 — Rask il Doganiere Scartato)
+15. fossa_champ_2       (Rank 2 — Zara la Vipera Nuda)
+16. fossa_champ_3       (Rank 3 — Fratello Malakor delle Catene)
+17. fossa_champ_4       (Rank 4 — Astrid la Spezzacollo)
+18. fossa_champ_5       (Rank 5 — Re Vargo, Signore della Fossa)
+
+========================================================
+F) SCENE ESPLICITE A SCHERMO INTERO (CG GALLERIA) - assets/gallery/ (16:9 JPG/WEBP)
+========================================================
+10 CG principali:
+1.  gallery_06.jpg  (Risveglio di Sera)
+2.  gallery_01.jpg  (Rossa sul Sale)
+3.  gallery_05.jpg  (Vapore ai Bagni di Cenere)
+4.  gallery_03.jpg  (Vael in Castita')
+5.  gallery_02.jpg  (Perquisizione sul Ponte)
+6.  gallery_12.jpg  (Notte Calda in Tenda)
+7.  gallery_10.jpg  (Caduta del Capo Mastino - Marrok)
+8.  gallery_08.jpg  (Visita all'Ambulatorio della Cerusica)
+9.  gallery_09.jpg  (La Rivolta di Sera - Demone del Marchio)
+10. gallery_07.jpg  (Parata Petplay & Ponyplay in Piazza)
+
+========================================================
+G) PRIGIONIERE E SCHIAVI DEL COVO - assets/slaves/ (PNG TRASPARENTE, 3:4)
+========================================================
+Prigioniere catturabili da storia/taglie/fossa (12 PNG - PRIORITA' ALTA):
+- prig_nira.png     (Nira, Esattrice dei Mastini)
+- prig_vex.png      (Vex, Tagliagole dei Vicoli)
+- prig_rossa.png    (Rossa, Tagliagole del Sale)
+- prig_kora.png     (Kora, Frustatrice di Cenere)
+- prig_leda.png     (Leda, Inquisitrice del Ponte)
+- prig_vael.png     (Vael)
+- prig_lyssa.png    (Lyssa, Frustatrice del Pizzo)
+- prig_mirella.png  (Sorella Mirella, Eretica)
+- prig_sable.png    (Sable, la Cagna del Cantiere)
+- prig_yvette.png   (Yvette, Cerimoniera di Velluto)
+- prig_zara.png     (Zara, la Vipera della Fossa)
+- prig_astrid.png   (Astrid, Valchiria della Fossa)
+
+Mercato Schiavi (48 PNG - PRIORITA' MEDIA, da fare a blocchi):
+- sch_loren.png     (Loren, Femboy in Gabbia, uomo)
+- sch_kuro.png      (Kuro, Pet Umano Addestrato, uomo)
+- sch_elena.png     (Elena, Ponygirl da Soma, donna)
+- sch_mira.png      (Mira, Paziente Ribelle, donna)
+- sch_selene.png    (Selene, Novizia Sconsacrata, donna)
+- sch_dante.png     (Dante, Ex-Mercenario Spezzato, uomo)
+- sch_kiara.png     (Kiara, Coniglietta del Debito, donna)
+- sch_milo.png      (Milo, Paggio della Corte Caduto, uomo)
+- sch_iris.png      (Iris, Cameriera Gotica, donna)
+- sch_branko.png    (Branko, Ponyboy da Tiro, uomo)
+- sch_nina.png      (Nina, Gattina Silenziosa, donna)
+- sch_valerio.png   (Valerio, Contabile Indebitato, uomo)
+- sch_vera.png      (Vera, Ex-Mistress Decaduta, donna)
+- sch_tobia.png     (Tobia, Cagnolino da Guinzaglio, uomo)
+- sch_clelia.png    (Clelia, Danzatrice del Velo, donna)
+- sch_soren.png     (Soren, Apprendista Alchimista, uomo)
+- sch_gaia.png      (Gaia, Lottatrice della Darsena, donna)
+- sch_nico.png      (Nico, Modello in Latex, uomo)
+- sch_greta.png     (Greta, Sarta dei Bassifondi, donna)
+- sch_alessio.png   (Alessio, Doganiere Corrotto, uomo)
+- sch_noemi.png     (Noemi, Ponygirl da Parata, donna)
+- sch_yuri.png      (Yuri, Acrobata di Shibari, uomo)
+- sch_amara.png     (Amara, Sacerdotessa dell'Ombra, donna)
+- sch_rocco.png     (Rocco, Fabbro Incatenato, uomo)
+- sch_bianca.png    (Bianca, Infermiera della Clinica, donna)
+- sch_liam.png      (Liam, Coniglietto del Prive', uomo)
+- sch_sasha.png     (Sasha, Cacciatrice di Taglie Catturata, donna)
+- sch_matteo.png    (Matteo, Cavaliere Caduto, uomo)
+- sch_morgana.png   (Morgana, Regina del Latex, donna)
+- sch_elias.png     (Elias, Schiavo d'Oro della Corte, uomo)
+- sch_dalia.png     (Dalia, Hucow della Darsena, donna)
+- sch_marco.png     (Marco, Toro da Mungitura, uomo)
+- sch_ettore.png    (Ettore, Ex-Ufficiale Caduto, uomo)
+- sch_claudio.png   (Claudio, Servo Incatenato, uomo)
+- sch_flavio.png    (Flavio, Gimp Silenzioso, uomo)
+- sch_samuele.png   (Samuele, Pup Obbediente, uomo)
+- sch_angel.png     (Angel, Sissy Principessa in Pizzo, uomo)
+- sch_noah.png      (Noah, Camerierina Sissy, uomo)
+- sch_kiki.png      (Kiki, Coniglietto del Prive', uomo)
+- sch_leo.png       (Leo, Collegiale Sissy Ribelle, uomo)
+- sch_lilith.png    (Lilith, Cortigiana Futa della Corte, futa)
+- sch_astra.png     (Astra, Valchiria Futa dell'Arena, futa)
+- sch_chloe.png     (Chloe, Hucow Futa da Mungitura, futa)
+- sch_raven.png     (Raven, Mistress Futa in Latex, futa)
+- sch_zoe.png       (Zoe, Coniglietta Futa in Gabbietta, futa)
+- sch_medea.png     (Medea, Sacerdotessa Futa dell'Eclissi, futa)
+- sch_naomi.png     (Naomi, Bambola Futa di Porcellana, futa)
+- sch_vyra.png      (Vyra, Corsara Futa dei Moli, futa)
+
+========================================================
+H) SET VESTIARIO & GIOCATTOLI - assets/sets/ (3:4 JPG o PNG TRASPARENTE)
+========================================================
+46 immagini:
+bunny, rigger, mistress, maid, suora, pet, pony, latex, harem, infermiera,
+sacerdotessa, corsara, schiava, assassina, collegiale, reggente,
+leather_master, inquisitore, nobile_velluto, capitano_canali, gladiatore_fossa,
+rigger_uomo, pup_uomo, militare, sacerdote, cultista, carceriere, prigioniero,
+fb_principessa, fb_goth, fb_maid, fb_bunny, fb_collegiale, fb_latex, fb_novizio,
+hucow_vacca, hucow_toro, gimp_enclosure, doll_vivente, human_furniture,
+toy_castita, toy_clinica, toy_pet_code, toy_privazione, toy_vincoli, toy_strapon
+
+========================================================
+I) PIERCING - assets/piercings/ (1:1 JPG/WEBP)
+========================================================
+24 immagini:
+pa, reverse_pa, frenum, frenum_ladder, ampallang, apadravya, dydoe, hafada,
+lorum, guiche, vch, hch, christina, triangle, inner_labia, outer_labia,
+fourchette, princess_albertina, isabella, clit_direct, capezzoli, lingua,
+septum, ombelico
+
+========================================================
+L) TROFEI E RELIQUIE - assets/trophies/ e assets/relics/ (1:1 JPG/WEBP)
+========================================================
+Trofei (7):
+- trophy_01, trophy_02, trophy_03, trophy_04, trophy_05, tr_corvus, tr_fossa_re
+
+Reliquie (6):
+- relic_01, relic_03, relic_04, relic_07, relic_06, rel_lettera_convoglio
+
+========================================================
+RIEPILOGO NUMERICO
+========================================================
+- Mappe interattive (nuove per v3):       2
+- PG (tutti i generi + stadi lotta):     10
+- Sera:                                   9
+- PNG fissi:                              8  (+8 _nudo opzionali)
+- Nemici in lotta:                       18  (o 54 con tutti e 3 gli stadi di vestiti)
+- CG Galleria a schermo intero:          10
+- Prigioniere (12) + Schiavi (48):       60
+- Set vestiario & giocattoli:            46
+- Piercing:                              24
+- Trofei (7) + Reliquie (6):             13
+--------------------------------------------------------
+TOTALE BASE COMPLETO:                   200 immagini
+(244 se fai tutti i 3 stadi di lotta per ogni nemico + PNG nudi)
+
+ORDINE CONSIGLIATO PER PUBBLICARE SUBITO UNA DEMO SU ITCH.IO:
+1) Mappe (2) + PG scelto (3) + Sera (2) + Ottavia (2) + primi 2 nemici x3 stadi (6) + 1 CG (1) = 16 immagini -> Demo giocabile subito!
+2) Restanti PNG (6) + altri scontri storia (4) + 12 Prigioniere + altre 9 CG -> Capitolo 1 completo!
+3) Schiavi Mercato, Set, Piercing, Trofei e Reliquie -> Edizione completa 100%!
